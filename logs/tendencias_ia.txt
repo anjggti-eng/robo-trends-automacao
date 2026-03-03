@@ -1,0 +1,2059 @@
+
+--- Thu Feb 19 15:25:17 2026 ---
+**Análise dos Títulos**
+
+**Principais Temas Recorrentes:**
+
+1. Economia e Finanças
+2. Tecnologia e Inovação
+3. Esportes
+4. Notícias Gerais
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Economia e Finanças:
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado revisa inflação para 3,95% e melhora projeção anual - meutudo
+2. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA. Queria o feedback de vocês
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	* Tecnologia no jurídico: 5 tendências para 2026 - Debate Jurídico
+3. Esportes:
+	* Calendário das principais competições de esportes Olímpicos de 2026: veja a agenda - Milano Cortina 2026
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil
+	* CBF oficializa amistoso contra o Egito no último jogo antes da Copa do Mundo 2026 - ge
+
+**Frequência de cada Tema:**
+
+1. Economia e Finanças (5)
+2. Tecnologia e Inovação (3)
+3. Esportes (3)
+
+**Intensidade da Tendência:**
+
+* Baixa: Economia e Finanças
+* Moderada: Tecnologia e Inovação, Esportes
+
+**Classificação da Tendência:**
+
+* Frequência de aparição:
+	+ Economia e Finanças: baixa
+	+ Tecnologia e Inovação: moderada
+	+ Esportes: moderada
+* Relevância pública:
+	+ Economia e Finanças: alta
+	+ Tecnologia e Inovação: média
+	+ Esportes: média
+* Potencial de engajamento:
+	+ Economia e Finanças: baixo
+	+ Tecnologia e Inovação: alto
+	+ Esportes: alto
+* Impacto econômico/ social/ tecnológico:
+	+ Economia e Finanças: alto
+	+ Tecnologia e Inovação: alto
+	+ Esportes: médio
+
+**Tendências Identificadas:**
+
+1. **TENDÊNCIA:** Economia e Finanças
+**Tema:** Mercado financeiro
+**Palavras-chave:** inflação, mercado, economia
+**Frequência:** 5
+**Classificação:** Baixa
+**Score:** 6/10
+**Sugestão de artigos:** 2-3 artigos sobre a previsão da inflação e o impacto no mercado financeiro.
+Ângulos sugeridos: análise da política econômica, implicações para os investidores.
+
+2. **TENDÊNCIA:** Tecnologia e Inovação
+**Tema:** Plataforma de análise de ações brasileiras com IA
+**Palavras-chave:** IA, análise de ações, tecnologia
+**Frequência:** 1
+**Classificação:** Moderada
+**Score:**
+
+--- Thu Feb 19 15:34:31 2026 ---
+**Análise de Tendências**
+
+**Principais temas recorrentes:**
+
+1. Economia e Finanças
+2. Tecnologia e Inovação
+3. Esportes e Competições
+4. Política e Governo
+5. Mercado e Comércio
+
+**Agrupamentos semânticos (títulos que tratam do mesmo assunto):**
+
+1. Economia e Finanças:
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado revisa inflação para 3,95% e melhora projeção anual - meutudo
+2. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA. Queria o feedback de vocês
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	* Tecnologia no jurídico: 5 tendências para 2026 - Debate Jurídico
+3. Esportes e Competições:
+	* Calendário das principais competições de esportes Olímpicos de 2026: veja a agenda - Milano Cortina 2026
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil
+	* CBF oficializa amistoso contra o Egito no último jogo antes da Copa do Mundo 2026 - ge
+4. Política e Governo:
+	* ‘Governo brasileiro precisa proteger a indústria’, diz presidente da Nissan
+5. Mercado e Comércio:
+	* Globo amplia reformulação da GeTV e chega ao terceiro narrador para 2026 - Terra
+
+**Frequência de cada tema:**
+
+1. Economia e Finanças (4)
+2. Tecnologia e Inovação (3)
+3. Esportes e Competições (3)
+4. Política e Governo (2)
+5. Mercado e Comércio (2)
+
+**Intensidade da tendência:**
+
+* Baixa: Economia e Finanças, Política e Governo
+* Moderada: Tecnologia e Inovação, Esportes e Competições
+* Quente: Mercado e Comércio
+
+**Classificação da tendência:**
+
+1. Economia e Finanças - baixa
+2. Tecnologia e Inovação - moderada
+3. Esportes e Competições - moderada
+4. Política e Governo - baixa
+5. Mercado e Comércio - quente
+
+**Score (0-10):**
+
+1. Economia e Finanças - 2
+2. Tecnologia e Inovação - 6
+3. Esportes e Competições - 4
+4. Política e Governo - 1
+5. Mercado e Comércio - 8
+
+**Sugestão de artigos:**
+
+1. Economia e Finanças - 2-3 artigos
+2. Tecnologia e Inovação - 4-6 artigos
+3. Esportes e Competições - 3-5 artigos
+4. Política e Governo - 1-2 artigos
+5. Mercado e Comércio - 5-7 artigos
+
+**Sugestão de ângulos editoriais:**
+
+1.
+
+--- Thu Feb 19 16:00:24 2026 ---
+Aqui estão os resultados da análise:
+
+**Tendências recorrentes:**
+
+1. Economia e finanças (mercado financeiro, inflação, juros estáveis)
+2. Tecnologia e inovação (análise de ações brasileiras com IA, tendências tecnológicas para 2026)
+3. Esportes (Copa do Mundo 2026, amistoso contra o Egito, calendário das principais competições Olímpicos)
+4. Política e sociedade (governo brasileiro, indústria, racismo)
+
+**Agrupamentos semânticos:**
+
+1. Economia e finanças:
+	* Mercado financeiro reduz estimativa de inflação este ano
+	* Economia desacelera em dezembro, mas mercado mantém cenário de juros estáveis
+2. Tecnologia e inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026
+3. Esportes:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas
+	* Calendário das principais competições de esportes Olímpicos de 2026: veja a agenda
+4. Política e sociedade:
+	* Um fã solitário do Benfica, negro, aplaudindo a decisão do árbitro de iniciar o protocolo anti-racismo da UEFA
+	* ‘Governo brasileiro precisa proteger a indústria’, diz presidente da Nissan
+
+**Frequência e classificação:**
+
+1. Economia e finanças (moderada)
+2. Tecnologia e inovação (quente)
+3. Esportes (moderada)
+4. Política e sociedade (baixa)
+
+**Score e sugestões de artigos e ângulos editoriais:**
+
+1. Economia e finanças:
+TENDÊNCIA: Inflação
+Tema: Mercado financeiro reduz estimativa de inflação este ano
+Palavras-chave: inflação, mercado financeiro, juros estáveis
+Frequência: Moderada
+Classificação: Baixa
+Score: 6/10
+Sugestão de artigos: "Inflação em alta: como isso afeta o seu bolso"
+Ângulos sugeridos: Analise da inflação e suas consequências para a economia brasileira
+
+2. Tecnologia e inovação:
+TENDÊNCIA: Inovação
+Tema: 5 tendências tecnológicas que vão definir o caixa do varejo em 2026
+Palavras-chave: inovação, tecnologia, varejo
+Frequência: Quente
+Classificação: Quente
+Score: 8/10
+Sugestão de artigos: "5 tendências tecnológicas que mudarão o jogo do varejo em 2026"
+Ângulos sugeridos: Análise das consequências da inovação para a indústria e o consumidor
+
+3. Esportes:
+TENDÊNCIA: Copa do Mundo
+Tema: Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas
+Palavras-chave: Copa do Mundo, esportes, aeroporto
+Frequência: Moderada
+Classificação: Baixa
+Score: 5/10
+Sugestão de artigos: "Como a Copa do
+
+--- Thu Feb 19 17:18:14 2026 ---
+**Análise das Tendências**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esportes e Copa do Mundo
+4. Política e Governo
+5. Mercado e Previsões
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Tecnologia e Inovação:
+	* "Criei uma plataforma gratuita de análise de ações brasileiras com IA."
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026"
+	* "Tecnologia no jurídico: 5 tendências para 2026"
+2. Economia e Finanças:
+	* "Mercado reduz previsão da inflação para 3,95% este ano"
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%"
+	* "Mercado revisa inflação para 3,95% e melhora projeção anual"
+3. Esportes e Copa do Mundo:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas"
+	* "Calendário das principais competições de esportes Olímpicos de 2026: veja a agenda"
+4. Política e Governo:
+	* "'Governo brasileiro precisa proteger a indústria', diz presidente da Nissan"
+5. Mercado e Previsões:
+	* "Economia desacelera em dezembro, mas mercado mantém cenário de juros estável"
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (4)
+2. Economia e Finanças (3)
+3. Esportes e Copa do Mundo (2)
+4. Política e Governo (1)
+5. Mercado e Previsões (2)
+
+**Intensidade da Tendência:**
+
+* Baixa: 2
+* Moderada: 4
+* Quente: 2
+* Explosiva: 0
+
+**Classificação da Tendência:**
+
+* Baixa: Política e Governo, Mercado e Previsões
+* Moderada: Tecnologia e Inovação, Economia e Finanças, Esportes e Copa do Mundo
+* Quente: Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas
+
+**Score de 0 a 10:**
+
+* Baixa: 2-3
+* Moderada: 4-5
+* Quente: 7-8
+
+**Sugestão de Quantos Artigos Gerar:**
+
+* Baixa: 1-2
+* Moderada: 2-3
+* Quente: 3-4
+
+**Sugestão de Ângulos Editoriais:**
+
+* Baixa: Análise da política e governo brasileiro, impacto na economia
+* Moderada: Discussão sobre a importância da tecnologia para o futuro do Brasil, análise da inflação e seus efeitos no mercado financeiro
+* Quente: Cobertura especial da Copa do Mundo 2026, análise dos impactos econômicos e sociais
+
+**Tendências Identificadas:**
+
+1. **Tecnologia e Inovação**
+	* Tema: Desenvolvimento de tecnologias para o futuro do Brasil
+	* Palavras-chave: IA, inovação, tecnologia
+	*
+
+--- Thu Feb 19 17:29:35 2026 ---
+**Análise**
+
+**Principais temas recorrentes:**
+
+1. Economia e Finanças (6 títulos)
+2. Tecnologia e Inovação (5 títulos)
+3. Esportes (4 títulos)
+4. Copa do Mundo 2026 (3 títulos)
+
+**Agrupamentos semânticos:**
+
+* Tendências tecnológicas para o varejo em 2026
+	+ "Criei uma plataforma gratuita de análise de ações brasileiras com IA"
+	+ "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" (DComercio)
+	+ "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" (Fast Company Brasil)
+* Mercado financeiro e inflação
+	+ "Mercado reduz previsão da inflação para 3,95% este ano" (Agência Brasil)
+	+ "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" (G1)
+	+ "Mercado revisa inflação para 3,95% e melhora projeção anual" (meutudo)
+* Copa do Mundo 2026
+	+ "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" (Times Brasil)
+	+ "Calendário das principais competições de esportes Olímpicos de 2026: veja a agenda" (Milano Cortina 2026)
+	+ "CBF oficializa amistoso contra o Egito no último jogo antes da Copa do Mundo 2026" (ge)
+
+**Frequência e Classificação da tendência:**
+
+1. Economia e Finanças (baixa) - Score: 4
+2. Tecnologia e Inovação (quente) - Score: 8
+3. Esportes (moderada) - Score: 6
+
+**Tendências identificadas:**
+
+1. **TENDÊNCIA:** Economia e Finanças
+**Tema:** Mercado financeiro e inflação
+**Palavras-chave:** Inflação, mercado financeiro, economia
+**Frequência:** Baixa (3 títulos)
+**Classificação:** Baixa
+**Score:** 4
+**Sugestão de artigos:** 2-3 artigos sobre a previsão da inflação e sua influência no mercado financeiro.
+**Ângulos sugeridos:** Análise da evolução da inflação, impacto na economia brasileira e perspectivas para o futuro.
+
+2. **TENDÊNCIA:** Tecnologia e Inovação
+**Tema:** Tendências tecnológicas para o varejo em 2026
+**Palavras-chave:** IA, inovação, varejo
+**Frequência:** Quente (3 títulos)
+**Classificação:** Quente
+**Score:** 8
+**Sugestão de artigos:** 4-5 artigos sobre as tendências tecnológicas para o varejo em 2026 e seu impacto no setor.
+**Ângulos sugeridos:** Análise das principais tendências, como a IA e a inovação, e sua influência no varejo.
+
+3. **TENDÊNCIA:** Esportes
+**Tema:** Copa do Mundo 2026 e esportes olímpicos
+**Palavras-chave:** Copa do Mundo, esportes olímpicos, calendário
+**F
+
+--- Thu Feb 19 17:41:11 2026 ---
+**Análise de Tendências**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia (5 títulos)
+2. Economia/Inflação/Juros (4 títulos)
+3. Copa do Mundo 2026 (3 títulos)
+4. Esportes/Olimpíadas (2 títulos)
+5. Política/Governo (2 títulos)
+
+**Agrupamentos Semânticos:**
+
+1. Tecnologia e Economia:
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" (DComercio)
+	* "Tecnologia no jurídico: 5 tendências para 2026" (Debate Jurídico)
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" (Fast Company Brasil)
+2. Economia e Inflação:
+	* "Mercado reduz previsão da inflação para 3,95% este ano" (Agência Brasil)
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" (G1)
+	* "Mercado revisa inflação para 3,95% e melhora projeção anual" (meutudo)
+3. Copa do Mundo 2026:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" (Times Brasil)
+	* "Calendário das principais competições de esportes Olímpicos de 2026: veja a agenda" (Milano Cortina 2026)
+	* "Seleção brasileira enfrentará Egito em último amistoso antes da Copa do Mundo" (O Globo)
+
+**Frequência e Classificação da Tendência:**
+
+1. Tecnologia (5 títulos) - Quente
+2. Economia/Inflação/Juros (4 títulos) - Moderada
+3. Copa do Mundo 2026 (3 títulos) - Moderada
+4. Esportes/Olimpíadas (2 títulos) - Baixa
+5. Política/Governo (2 títulos) - Baixa
+
+**Tendências e Sugestões:**
+
+1. **Tecnologia**
+	* Tema: "Inovação em tecnologia"
+	* Palavras-chave: "IA", "inovação", "tecnoologia"
+	* Frequência: 5
+	* Classificação: Quente
+	* Score: 8/10
+	* Sugestão de artigos: 3-4
+	* Ângulos sugeridos: "Impacto da IA na economia brasileira", "Desenvolvimento de tecnologias em 2026"
+2. **Economia/Inflação/Juros**
+	* Tema: "Previsão de inflação e juros"
+	* Palavras-chave: "inflação", "juros", "economia"
+	* Frequência: 4
+	* Classificação: Moderada
+	* Score: 6/10
+	* Sugestão de artigos: 2-3
+	* Ângulos sugeridos: "Impacto da inflação na economia brasileira", "Previsão de juros para 2026"
+3. **Copa do Mundo 2026**
+	* Tema: "Preparativos para a Copa do Mundo 2026"
+	* Palavras-chave: "Copa do Mundo", "esportes", "Olímpicos"
+
+
+--- Thu Feb 19 18:05:28 2026 ---
+**Análise dos Títulos**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia (7 títulos)
+2. Economia (5 títulos)
+3. Copa do Mundo (3 títulos)
+4. Esportes (3 títulos)
+
+**Agrupamentos Semânticos:**
+
+1. Tecnologia e economia:
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" - DComercio
+	* "Tecnologia no jurídico: 5 tendências para 2026" - Debate Jurídico
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" - Fast Company Brasil
+2. Economia e mercado:
+	* "Mercado reduz previsão da inflação para 3,95% este ano" - Agência Brasil
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" - G1
+	* "Mercado revisa inflação para 3,95% e melhora projeção anual" - meutudo
+3. Copa do Mundo e esportes:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" - Times Brasil
+	* "Calendário das principais competições de esportes Olímpicos de 2026: veja a agenda" - Milano Cortina 2026
+	* "Seleção brasileira enfrentará Egito em último amistoso antes da Copa do Mundo" - O Globo
+
+**Frequência de cada Tema:**
+
+1. Tecnologia (7 títulos)
+2. Economia (5 títulos)
+3. Copa do Mundo (3 títulos)
+4. Esportes (3 títulos)
+
+**Intensidade da Tendência:**
+
+* Baixa: 0-20% (mercado financeiro, inflação)
+* Moderada: 21-50% (tecnologia, economia)
+* Quente: 51-80% (Copa do Mundo, esportes)
+* Explosiva: 81-100% (nenhum título atinge este nível)
+
+**Classificação da Tendência:**
+
+1. Tecnologia: moderada
+2. Economia: baixa
+3. Copa do Mundo: quente
+
+**Score de 0 a 10:**
+
+1. Tecnologia: 6/10
+2. Economia: 4/10
+3. Copa do Mundo: 8/10
+
+**Sugestão de Quantos Artigos Gerar:**
+
+1. Tecnologia: 2-3 artigos
+2. Economia: 1-2 artigos
+3. Copa do Mundo: 2-3 artigos
+
+**Sugestão de Ângulos Editoriais:**
+
+1. Tecnologia:
+	* "5 tendências tecnológicas que vão mudar o Brasil"
+	* "A IA no mercado financeiro: oportunidades e desafios"
+2. Economia:
+	* "Inflação: como a redução da previsão afeta os brasileiros"
+	* "O impacto da economia sobre a indústria brasileira"
+3. Copa do Mundo:
+	* "A Copa do Mundo 2026: um desafio para o setor aéreo europeu"
+	* "Como a seleção brasileira se prepara para a Copa do Mundo"
+
+**TENDÊNCIA:** Tecnologia
+**Tema:** A IA no mercado financeiro:
+
+--- Thu Feb 19 20:00:57 2026 ---
+**Análise dos Títulos**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia (8 títulos)
+2. Economia (5 títulos)
+3. Futebol (3 títulos)
+4. Copa do Mundo 2026 (2 títulos)
+
+**Agrupamentos Semânticos:**
+
+1. Tendências tecnológicas em 2026:
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" (DComercio)
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" (Fast Company Brasil)
+	* "Tecnologia no jurídico: 5 tendências para 2026" (Debate Jurídico)
+2. Economia e inflação:
+	* "Mercado reduz previsão da inflação para 3,95% este ano" (Agência Brasil)
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" (G1)
+	* "Mercado revisa inflação para 3,95% e melhora projeção anual" (meutudo)
+3. Futebol:
+	* "Fluminense igualou a quarta maior sequência de invencibilidade em casa do futebol brasileiro no século XXI" (netflu.com.br)
+4. Copa do Mundo 2026:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" (Times Brasil)
+	* "CBF oficializa amistoso contra o Egito no último jogo antes da Copa do Mundo 2026" (ge)
+
+**Frequência de cada Tema:**
+
+1. Tecnologia (8 títulos)
+2. Economia (5 títulos)
+3. Futebol (3 títulos)
+4. Copa do Mundo 2026 (2 títulos)
+
+**Intensidade da Tendência:**
+
+* Baixa: Economia e inflação (3 títulos)
+* Moderada: Tecnologia (8 títulos), Futebol (3 títulos)
+* Quente: Copa do Mundo 2026 (2 títulos)
+* Explosiva: Nenhuma tendência identificada
+
+**Classificação da Tendência:**
+
+* Baixa: Economia e inflação
+* Moderada: Tecnologia, Futebol
+* Quente: Copa do Mundo 2026
+
+**Score de 0 a 10:**
+
+* Baixa: 2-3
+* Moderada: 4-5
+* Quente: 6-7
+
+**Sugestão de Quantos Artigos Gerar:**
+
+* Baixa: 1-2 artigos
+* Moderada: 2-3 artigos
+* Quente: 3-4 artigos
+
+**Sugestão de Ângulos Editoriais:**
+
+* Baixa: Análise da inflação e suas implicações para a economia
+* Moderada: Tendências tecnológicas em 2026 e como elas afetam o mercado
+* Quente: Copa do Mundo 2026 e seu impacto no setor aéreo europeu
+
+**TENDÊNCIAS:**
+
+1. **Tecnologia em 2026**
+Tema: Tendências tecnológicas em 2026
+Palavras-chave: IA, inovação, mercado
+Frequência: Moderada
+Classificação: Moderada
+Score: 5
+Sugestão de artigos: 2-
+
+--- Thu Feb 19 21:00:21 2026 ---
+**Análise de Tendências**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esportes e Copa do Mundo 2026
+4. Mercado e Previsões de Inflação
+5. Notícias Gerais
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA.
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	* 8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil
+2. Economia e Finanças:
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado revisa inflação para 3,95% e melhora projeção anual - meutudo
+3. Esportes e Copa do Mundo 2026:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+	* Calendário das principais competições de esportes Olímpicos de 2026: veja a agenda - Milano Cortina 2026
+4. Notícias Gerais:
+	* Globo amplia reformulação da GeTV e chega ao terceiro narrador para 2026 - Terra
+	* Sport reage a parecer da PGR sobre título do Campeonato Brasileiro de 1987 - CNN Brasil
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (4)
+2. Economia e Finanças (3)
+3. Esportes e Copa do Mundo 2026 (2)
+4. Notícias Gerais (2)
+
+**Intensidade da Tendência:**
+
+* Baixa: Notícias gerais e esportes
+* Moderada: Tecnologia e inovação, economia e finanças
+* Quente: Mercado e previsões de inflação
+
+**Classificação da Tendência:**
+
+1. Tecnologia e Inovação - quente
+2. Economia e Finanças - moderada
+3. Esportes e Copa do Mundo 2026 - baixa
+4. Notícias Gerais - baixa
+
+**Score de 0 a 10:**
+
+* Tecnologia e Inovação - 8/10
+* Economia e Finanças - 7/10
+* Esportes e Copa do Mundo 2026 - 5/10
+* Notícias Gerais - 4/10
+
+**Sugestão de Quantos Artigos Gerar:**
+
+* Tecnologia e Inovação - 3-4 artigos
+* Economia e Finanças - 2-3 artigos
+* Esportes e Copa do Mundo 2026 - 1-2 artigos
+* Notícias Gerais - 1 artigo
+
+**Sugestão de Ângulos Editoriais:**
+
+* Tecnologia e Inovação:
+	+ "5 tendências tecnológicas que vão mudar o Brasil"
+	+ "A importância da IA na economia brasileira"
+* Economia e Finanças:
+	+ "O impacto da infl
+
+--- Thu Feb 19 21:52:14 2026 ---
+**Análise de Tendências**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esporte e Lazer
+4. Política e Governo
+5. Mercado e Comércio
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Tendências econômicas e financeiras:
+	* Mercado reduz previsão da inflação para 3,95% este ano
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%
+	* Mercado revisa inflação para 3,95% e melhora projeção anual
+2. Tendências tecnológicas:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	* 8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil
+3. Tendências esportivas:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil
+4. Tendências políticas:
+	* Governo brasileiro precisa proteger a indústria', diz presidente da Nissan
+	* Carlo Ancelotti indica permanência na seleção brasileira e revela possível novo contrato
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (5)
+2. Economia e Finanças (4)
+3. Esporte e Lazer (3)
+4. Política e Governo (2)
+
+**Intensidade da Tendência:**
+
+* Baixa: 2
+* Moderada: 6
+* Quente: 1
+* Explosiva: 0
+
+**Classificação da Tendência:**
+
+* Baixa: Frequência baixa, relevância pública moderada
+* Moderada: Frequência média, relevância pública alta
+* Quente: Frequência alta, relevância pública muito alta
+* Explosiva: Frequência muito alta, relevância pública extremamente alta
+
+**Retorno de Dados para Cada Tendência:**
+
+1. **Tecnologia e Inovação**
+	* Tema: Plataformas de análise de ações brasileiras com IA
+	* Palavras-chave: IA, análise de ações, plataforma gratuita
+	* Frequência: 5
+	* Classificação: Moderada
+	* Score: 7/10
+	* Sugestão de artigos: 2-3
+	* Ângulos sugeridos: Impacto da tecnologia na economia brasileira, como a IA pode mudar o mercado financeiro
+2. **Economia e Finanças**
+	* Tema: Previsão da inflação para 2026
+	* Palavras-chave: Inflação, previsão, mercado financeiro
+	* Frequência: 4
+	* Classificação: Moderada
+	* Score: 8/10
+	* Sugestão de artigos: 2-3
+	* Ângulos sugeridos: Impacto da inflação no poder aquisitivo dos brasileiros, como as empresas podem se adaptar à nova realidade econômica
+3. **Esporte
+
+--- Thu Feb 19 22:44:26 2026 ---
+**Análise da lista de títulos**
+
+**1. Principais temas recorrentes:**
+
+* Economia e Finanças
+* Tecnologia
+* Esporte
+* Política e Governo
+* Indústria e Comércio
+
+**2. Agrupamentos semânticos (títulos que tratam do mesmo assunto):**
+
+* Inflação:
+	+ Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	+ Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	+ Mercado revisa inflação para 3,95% e melhora projeção anual - meutudo
+* Copa do Mundo 2026:
+	+ Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+	+ Com venda concentrada no B2B, Copa do Mundo 2026 deve dobrar número de turistas brasileiros - Máquina do Esporte
+
+**3. Frequência de cada tema:**
+
+* Economia e Finanças (5)
+* Tecnologia (4)
+* Esporte (4)
+* Política e Governo (2)
+* Indústria e Comércio (1)
+
+**4. Intensidade da tendência:**
+
+* Baixa a moderada
+
+**Classificação de cada tendência:**
+
+- Frequência de aparição
+- Relevância pública
+- Potencial de engajamento
+- Impacto econômico/ social/ tecnológico
+
+**Tendências identificadas:**
+
+1. **Inflação e mercado financeiro**
+Tema: Inflação
+Palavras-chave: inflação, mercado financeiro, previsão
+Frequência: 3
+Classificação: baixa
+Score: 6/10
+Sugestão de artigos: 2-3
+Ângulos sugeridos: análise da inflação no Brasil, impacto na economia e nos consumidores
+
+2. **Copa do Mundo 2026**
+Tema: Copa do Mundo 2026
+Palavras-chave: Copa do Mundo, turismo, setor aéreo
+Frequência: 2
+Classificação: moderada
+Score: 7/10
+Sugestão de artigos: 1-2
+Ângulos sugeridos: impacto da Copa no Brasil, oportunidades para o setor aéreo e turismo
+
+3. **Tecnologia e inovação**
+Tema: Tecnologia
+Palavras-chave: tecnologia, inovação, mercado varejo
+Frequência: 2
+Classificação: moderada
+Score: 8/10
+Sugestão de artigos: 1-2
+Ângulos sugeridos: tendências tecnológicas para o futuro do varejo, impacto na economia e nos consumidores
+
+4. **Esporte e política**
+Tema: Esporte e Política
+Palavras-chave: esporte, política, Copa do Mundo
+Frequência: 2
+Classificação: moderada
+Score: 6/10
+Sugestão de artigos: 1-2
+Ângulos sugeridos: impacto da Copa no Brasil, relação entre esporte e política
+
+5. **Indústria e comércio**
+Tema: Indústria e Comércio
+Palavras-chave: indústria, comércio, Nissan
+Frequência: 1
+Classificação: baixa
+Score: 4/10
+Sugestão de artigos
+
+--- Thu Feb 19 23:27:08 2026 ---
+**Análise da lista de títulos**
+
+**1. Principais temas recorrentes:**
+- Tecnologia e inovação
+- Economia e inflação
+- Esporte (Copa do Mundo, Jogos Olímpicos)
+- Mercado financeiro
+- Indústria e negócios
+
+**2. Agrupamentos semânticos:**
+
+* Títulos sobre tecnologia e inovação:
+	+ 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	+ 8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil
+	+ Tecnologia no jurídico: 5 tendências para 2026 - Debate Jurídico
+* Títulos sobre economia e inflação:
+	+ Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	+ Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	+ Mercado revisa inflação para 3,95% e melhora projeção anual - meutudo
+* Títulos sobre esporte:
+	+ Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+	+ Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil
+* Títulos sobre mercado financeiro:
+	+ Globo amplia reformulação da GeTV e chega ao terceiro narrador para 2026 - Terra
+	+ Cupom Mercado Livre: 20% de desconto com economia de até 60 reais - MKT Esportivo
+* Títulos sobre indústria e negócios:
+	+ ‘Governo brasileiro precisa proteger a indústria’, diz presidente da Nissan
+	+ Com venda concentrada no B2B, Copa do Mundo 2026 deve dobrar número de turistas brasileiros - Máquina do Esporte
+
+**3. Frequência de cada tema:**
+
+* Tecnologia e inovação (4 títulos)
+* Economia e inflação (4 títulos)
+* Esporte (3 títulos)
+* Mercado financeiro (2 títulos)
+* Indústria e negócios (2 títulos)
+
+**4. Intensidade da tendência:**
+
+* Tecnologia e inovação: quente
+* Economia e inflação: moderada
+* Esporte: baixa
+* Mercado financeiro: moderada
+* Indústria e negócios: baixa
+
+**Tendências identificadas:**
+
+1. **Tecnologia e inovação**
+Tema: Tecnologia e inovação em 2026
+Palavras-chave: tecnologia, inovação, caixa do varejo, mercado financeiro
+Frequência: 4 títulos
+Classificação: quente
+Score: 8/10
+Sugestão de artigos: 2-3 artigos sobre tendências tecnológicas em 2026 e sua influência no mercado financeiro.
+Ângulos sugeridos: como as empresas podem se adaptar às novas tecnologias, impacto da inovação na economia.
+
+2. **Economia e inflação**
+Tema: Previsão de inflação para 2026
+Palavras-chave: inflação, mercado financeiro, previsão
+Frequência: 4
+
+--- Fri Feb 20 00:24:40 2026 ---
+**Análise da lista de títulos**
+
+**1. Principais temas recorrentes:**
+
+* Tecnologia e inovação
+* Economia e financeiro
+* Esporte
+* Política e governo
+* Mercado e negócios
+
+**2. Agrupamentos semânticos (títulos que tratam do mesmo assunto):**
+
+* Tendências tecnológicas para 2026:
+	+ "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" - DComercio
+	+ "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" - Fast Company Brasil
+	+ "Tecnologia no jurídico: 5 tendências para 2026" - Debate Jurídico
+* Inflação e mercado financeiro:
+	+ "Mercado reduz previsão da inflação para 3,95% este ano" - Agência Brasil
+	+ "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" - G1
+	+ "Mercado revisa inflação para 3,95% e melhora projeção anual" - meutudo
+* Copa do Mundo 2026:
+	+ "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" - Times Brasil
+	+ "Com venda concentrada no B2B, Copa do Mundo 2026 deve dobrar número de turistas brasileiros" - Máquina do Esporte
+
+**3. Frequência de cada tema:**
+
+* Tecnologia e inovação (4)
+* Economia e financeiro (4)
+* Esporte (3)
+* Política e governo (2)
+* Mercado e negócios (5)
+
+**4. Intensidade da tendência:**
+
+* Baixa: tecnologia e inovação, esporte
+* Moderada: economia e financeiro, política e governo
+* Quente: mercado e negócios
+
+**Tendências identificadas:**
+
+1. **Tecnologia no jurídico: 5 tendências para 2026**
+	* Tema principal: Tecnologia no jurídico
+	* Palavras-chave associadas: Jurídico, tecnologia, inovação
+	* Frequência detectada: Baixa
+	* Classificação: Moderada
+	* Score: 6/10
+	* Sugestão de artigos: 2-3
+	* Ângulos sugeridos: Análise da aplicação da tecnologia no setor jurídico, impacto na eficiência e redução de custos
+2. **Inflação e mercado financeiro**
+	* Tema principal: Inflação e mercado financeiro
+	* Palavras-chave associadas: Inflação, mercado financeiro, economia
+	* Frequência detectada: Moderada
+	* Classificação: Quente
+	* Score: 8/10
+	* Sugestão de artigos: 4-5
+	* Ângulos sugeridos: Análise da evolução da inflação e sua influência no mercado financeiro, impacto na economia e investimentos
+3. **Copa do Mundo 2026**
+	* Tema principal: Copa do Mundo 2026
+	* Palavras-chave associadas: Copa do Mundo, turismo, economia
+	* Frequência detectada: Baixa
+	* Classificação: Moderada
+	* Score: 7/10
+	* Sugestão de artigos: 2-3
+
+--- Fri Feb 20 01:21:21 2026 ---
+**Análise dos Títulos**
+
+**Principais Temas Recorrentes:**
+
+1. Economia e Finanças (inflação, mercado financeiro)
+2. Tecnologia e Inovação
+3. Esporte (futebol, Copa do Mundo)
+4. Mercado e Comércio (B2B, Cupom Mercado Livre)
+
+**Agrupamentos Semânticos:**
+
+1. Economia e Finanças:
+	* TWITTER: #ProvaDoLider
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado revisa inflação para 3,95% e melhora projeção anual - meutudo
+2. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA. Queria o feedback de vocês
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	* 8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil
+	* Tecnologia no jurídico: 5 tendências para 2026 - Debate Jurídico
+3. Esporte:
+	* Flamengo
+	* Bragantino perde de virada e está eliminado da Copa do Brasil | Futebol | O Liberal - O Liberal
+	* Flamengo vai mal e é derrotado pelo Lanús na Argentina; veja os melhores momentos
+4. Mercado e Comércio:
+	* Cupom Mercado Livre: 20% de desconto com economia de até 60 reais - MKT Esportivo
+	* Com venda concentrada no B2B, Copa do Mundo 2026 deve dobrar número de turistas brasileiros - Máquina do Esporte
+
+**Frequência e Classificação da Tendência:**
+
+1. Economia e Finanças (moderada)
+	* Frequência detectada: 4
+	* Classificação: moderada
+2. Tecnologia e Inovação (quente)
+	* Frequência detectada: 4
+	* Classificação: quente
+3. Esporte (baixa)
+	* Frequência detectada: 3
+	* Classificação: baixa
+4. Mercado e Comércio (moderada)
+	* Frequência detectada: 2
+	* Classificação: moderada
+
+**Tendências Identificadas:**
+
+1. **TENDÊNCIA:** Economia e Finanças
+**Tema:** Inflação e mercado financeiro
+**Palavras-chave:** inflação, mercado financeiro
+**Frequência:** 4
+**Classificação:** moderada
+**Score:** 6/10
+**Sugestão de artigos:** 2-3 artigos sobre a situação da economia brasileira e as implicações para o mercado financeiro.
+**Ângulos sugeridos:** análise da inflação, impacto na economia brasileira, perspectivas para o futuro.
+
+2. **TENDÊNCIA:** Tecnologia e Inovação
+**Tema:** Tendências tecnológicas em 2026
+**Palavras-chave:** IA, inovação, tecnologia
+**Frequência:** 4
+**Classificação:** quente
+**Score:** 8/10
+**Sugestão de artigos:** 2-3 artigos sobre as tend
+
+--- Fri Feb 20 01:50:47 2026 ---
+**Análise da lista de títulos**
+
+**1. Principais temas recorrentes:**
+
+* Tecnologia e inovação
+* Economia e inflação
+* Esporte (principalmente futebol)
+* Copa do Mundo 2026
+* Mercado financeiro
+
+**2. Agrupamentos semânticos (títulos que tratam do mesmo assunto):**
+
+* Tendências tecnológicas para 2026 (3 títulos)
+	+ "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" - DComercio
+	+ "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" - Fast Company Brasil
+	+ "Tecnologia no jurídico: 5 tendências para 2026" - Debate Jurídico
+* Inflação e mercado financeiro (3 títulos)
+	+ "Mercado reduz previsão da inflação para 3,95% este ano" - Agência Brasil
+	+ "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" - G1
+	+ "Mercado revisa inflação para 3,95% e melhora projeção anual" - meutudo
+
+**3. Frequência de cada tema:**
+
+* Tecnologia e inovação (4 títulos)
+* Economia e inflação (4 títulos)
+* Esporte (2 títulos)
+* Copa do Mundo 2026 (3 títulos)
+* Mercado financeiro (3 títulos)
+
+**4. Intensidade da tendência:**
+
+* Baixa: temas de esporte e Copa do Mundo
+* Moderada: temas de tecnologia, economia e inflação
+* Quente: tema de mercado financeiro
+
+**Classificação das tendências:**
+
+* Tecnologia e inovação: quente
+* Economia e inflação: moderada
+* Esporte: baixa
+* Copa do Mundo 2026: quente
+* Mercado financeiro: quente
+
+**Retorno dos resultados:**
+
+TENDÊNCIA: Tecnologia e Inovação
+Tema: 5 tendências tecnológicas que vão definir o caixa do varejo em 2026
+Palavras-chave: tecnologia, inovação, varejo, 2026
+Frequência: 4
+Classificação: Quente
+Score: 8/10
+Sugestão de artigos: 2-3 artigos sobre as principais tendências tecnológicas para o mercado de varejo em 2026.
+Ângulos sugeridos: como essas tendências afetarão os negócios dos varejistas, quais são as oportunidades e desafios que elas apresentam.
+
+TENDÊNCIA: Economia e Inflação
+Tema: Mercado reduz previsão da inflação para 3,95% este ano
+Palavras-chave: economia, inflação, mercado financeiro
+Frequência: 4
+Classificação: Moderada
+Score: 6/10
+Sugestão de artigos: 1-2 artigos sobre a redução da previsão da inflação e como isso afetará o mercado financeiro.
+Ângulos sugeridos: como essa mudança afetará os investimentos, quais são as implicações para a economia brasileira.
+
+TENDÊNCIA: Copa do Mundo 2026
+Tema: Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas compan
+
+--- Fri Feb 20 02:13:51 2026 ---
+**Análise de Tendências**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esporte e Lazer
+4. Política e Governo
+5. Mercado e Comércio
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA.
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	* 8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil
+	* Tecnologia no jurídico: 5 tendências para 2026 - Debate Jurídico
+2. Economia e Finanças:
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado revisa inflação para 3,95% e melhora projeção anual - meutudo
+3. Esporte e Lazer:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil
+	* Flamengo vai mal e é derrotado pelo Lanús na Argentina; veja os melhores momentos - ge
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (4)
+2. Economia e Finanças (3)
+3. Esporte e Lazer (3)
+
+**Intensidade da Tendência:**
+
+* Baixa: Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+* Moderada: Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+* Quente: Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+
+**Classificação da Tendência:**
+
+* Baixa: Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+* Moderada: Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+* Quente: Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+
+**Score (0-10):**
+
+* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil: 4
+* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1: 5
+* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil: 8
+
+**Sugestão de Artigos:**
+
+* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil: 2
+* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95
+
+--- Fri Feb 20 02:43:26 2026 ---
+**Análise de Tendências**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esporte e Lazer
+4. Política e Governo
+5. Mercado e Comércio
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA.
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	* 8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil
+	* Tecnologia no jurídico: 5 tendências para 2026 - Debate Jurídico
+2. Economia e Finanças:
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado revisa inflação para 3,95% e melhora projeção anual - meutudo
+3. Esporte e Lazer:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil
+	* Flamengo vai mal e é derrotado pelo Lanús na Argentina; veja os melhores momentos - ge
+4. Política e Governo:
+	* ‘Governo brasileiro precisa proteger a indústria’, diz presidente da Nissan - meutimao.com.br
+5. Mercado e Comércio:
+	* Cupom Mercado Livre: 20% de desconto com economia de até 60 reais - MKT Esportivo
+	* Gramado sintético deveria ser proibido no futebol profissional aqui no Brasil - meutimao.com.br
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (4)
+2. Economia e Finanças (3)
+3. Esporte e Lazer (3)
+4. Política e Governo (1)
+5. Mercado e Comércio (2)
+
+**Intensidade da Tendência:**
+
+* Baixa: Tecnologia e Inovação, Mercado e Comércio
+* Moderada: Economia e Finanças, Esporte e Lazer
+* Quente: Política e Governo
+
+**Classificação da Tendência:**
+
+1. Tecnologia e Inovação:
+	* Tema: "Inovação em ações brasileiras"
+	* Palavras-chave: IA, análise de ações, plataforma gratuita
+	* Frequência: 4
+	* Classificação: Moderada
+	* Score: 6/10
+	* Sugestão de artigos: 2-3
+	* Ângulos sugeridos: "Como a IA está revolucionando o mercado financeiro" e "A plataforma gratuita de análise de ações brasileiras com IA"
+2. Economia e Finanças:
+	* Tema: "Inflação no Brasil"
+	* Palavras-chave: inflação, previsão, mercado financeiro
+	* Frequência: 3
+	* Classificação: Moderada
+	* Score: 
+
+--- Fri Feb 20 03:06:35 2026 ---
+**Análise dos Títulos**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esporte
+4. Política e Governo
+5. Mercado de Trabalho
+
+**Agrupamentos Semânticos (Títulos que tratam do mesmo assunto):**
+
+1. Tendências tecnológicas para 2026:
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" - DComercio
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" - Fast Company Brasil
+	* "Tecnologia no jurídico: 5 tendências para 2026" - Debate Jurídico
+2. Inflação e Previsões Econômicas:
+	* "Mercado reduz previsão da inflação para 3,95% este ano" - Agência Brasil
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" - G1
+	* "Mercado financeiro estima inflação de 3,95% em 2026" - Poder360
+3. Copa do Mundo e Esporte:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" - Times Brasil
+	* "Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi..." - Comitê Olímpico do Brasil
+	* "Flamengo vai mal e é derrotado pelo Lanús na Argentina; veja os melhores momentos" - ge
+
+**Frequência de cada Tema:**
+
+1. Tecnologia e Inovação (4)
+2. Economia e Finanças (3)
+3. Esporte (3)
+4. Política e Governo (2)
+5. Mercado de Trabalho (1)
+
+**Intensidade da Tendência:**
+
+* Baixa: Mercado de Trabalho
+* Moderada: Tecnologia e Inovação, Economia e Finanças, Esporte
+* Quente: Política e Governo
+
+**Classificação da Tendência:**
+
+* Baixa: Mercado de Trabalho (Score: 2)
+* Moderada: Tecnologia e Inovação, Economia e Finanças, Esporte (Score: 5-6)
+* Quente: Política e Governo (Score: 8)
+
+**Sugestão de Artigos:**
+
+1. Mercado de Trabalho: "Profissões com menor futuro no mercado de trabalho em 2026" - O Globo
+2. Tecnologia e Inovação:
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" - DComercio
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" - Fast Company Brasil
+3. Economia e Finanças:
+	* "Mercado reduz previsão da inflação para 3,95% este ano" - Agência Brasil
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" - G1
+4. Esporte:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" - Times Brasil
+	* "Jogos Olímpicos de In
+
+--- Fri Feb 20 03:35:56 2026 ---
+**Análise dos Títulos**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esportes e Copa do Mundo
+4. Mercado e Previsões de Inflação
+5. Notícias Gerais
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA.
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	* 8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil
+	* Tecnologia no jurídico: 5 tendências para 2026 - Debate Jurídico
+2. Economia e Finanças:
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado financeiro estima inflação de 3,95% em 2026 - Poder360
+3. Esportes e Copa do Mundo:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil
+	* CBF oficializa amistoso contra o Egito no último jogo antes da Copa do Mundo 2026 - ge
+4. Mercado e Previsões de Inflação:
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado financeiro estima inflação de 3,95% em 2026 - Poder360
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (4)
+2. Economia e Finanças (4)
+3. Esportes e Copa do Mundo (3)
+4. Mercado e Previsões de Inflação (3)
+
+**Intensidade da Tendência:**
+
+* Baixa: 6 títulos
+* Moderada: 5 títulos
+* Quente: 2 títulos
+
+**Classificação da Tendência:**
+
+* Baixa: Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil (Score: 4)
+* Moderada: Tecnologia no jurídico: 5 tendências para 2026 - Debate Jurídico (Score: 6)
+* Quente: Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil (Score: 8)
+
+**Sugestões de Artigos e Ângulos Editoriais:**
+
+1. Tecnologia e Inovação:
+	* Título sugerido: "5 tendências tecnológicas que vão mudar o futuro do Brasil"
+	Ângulo sugerido: "Como a inteligência artificial está revolucionando a análise de ações brasileiras"
+2. Economia e Finanças:
+	* Título sugerido: "Previsões de inflação para
+
+--- Fri Feb 20 04:05:40 2026 ---
+**Análise da lista de títulos**
+
+**Principais temas recorrentes:**
+
+1. Tecnologia e inovação
+2. Economia e inflação
+3. Esporte (Copa do Mundo, Jogos Olímpicos)
+4. Mercado financeiro
+5. Notícias gerais
+
+**Agrupamentos semânticos:**
+
+1. Tendências tecnológicas:
+	* "Tecnologia no jurídico"
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" (DComercio)
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" (Fast Company Brasil)
+2. Notícias econômicas:
+	* "Mercado reduz previsão da inflação para 3,95% este ano" (Agência Brasil)
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" (G1)
+	* "Mercado financeiro estima inflação de 3,95% em 2026" (Poder360)
+3. Notícias esportivas:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" (Times Brasil)
+	* "Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi..." (Comitê Olímpico do Brasil)
+4. Notícias gerais:
+	* "Globo amplia reformulação da GeTV e chega ao terceiro narrador para 2026" (Terra)
+
+**Frequência de cada tema:**
+
+1. Tecnologia e inovação (3)
+2. Economia e inflação (4)
+3. Esporte (2)
+4. Mercado financeiro (3)
+5. Notícias gerais (2)
+
+**Intensidade da tendência:**
+
+* Baixa: notícias gerais, esporte
+* Moderada: tecnologia e inovação, economia e inflação
+* Quente: mercado financeiro
+
+**Classificação da tendência:**
+
+1. Tecnologia e inovação: quente
+2. Economia e inflação: moderada
+3. Esporte: baixa
+4. Mercado financeiro: quente
+5. Notícias gerais: baixa
+
+**Score de 0 a 10:**
+
+1. Tecnologia e inovação: 8/10
+2. Economia e inflação: 6/10
+3. Esporte: 4/10
+4. Mercado financeiro: 9/10
+5. Notícias gerais: 3/10
+
+**Sugestão de quantos artigos gerar:**
+
+1. Tecnologia e inovação: 2-3 artigos
+2. Economia e inflação: 2-3 artigos
+3. Esporte: 1-2 artigos
+4. Mercado financeiro: 3-4 artigos
+5. Notícias gerais: 1-2 artigos
+
+**Sugestão de ângulos editoriais:**
+
+1. Tecnologia e inovação:
+	* "Impacto da tecnologia na vida cotidiana"
+	* "Inovação em setores específicos (e.g., saúde, educação)"
+2. Economia e inflação:
+	* "Análise da inflação e suas consequências para a economia brasileira"
+	* "Estratégias para lidar com a inflação"
+3. Es
+
+--- Fri Feb 20 04:28:37 2026 ---
+**Análise da lista de títulos**
+
+**Principais temas recorrentes:**
+
+1. Tecnologia e inovação
+2. Economia e financeiro
+3. Esporte e entretenimento
+4. Política e governo
+5. Mercado e negócios
+
+**Agrupamentos semânticos (títulos que tratam do mesmo assunto):**
+
+1. Inflação e mercado financeiro:
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado financeiro estima inflação de 3,95% em 2026 - Poder360
+2. Copa do Mundo e esporte:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil
+	* Flamengo vai mal e é derrotado pelo Lanús na Argentina; veja os melhores momentos
+
+**Frequência de cada tema:**
+
+1. Tecnologia e inovação (4)
+2. Economia e financeiro (3)
+3. Esporte e entretenimento (3)
+4. Política e governo (2)
+5. Mercado e negócios (2)
+
+**Intensidade da tendência:**
+
+* Baixa: 1
+* Moderada: 6
+* Quente: 2
+* Explosiva: 0
+
+**Classificação das tendências:**
+
+1. Tecnologia e inovação:
+	* "Criei uma plataforma gratuita de análise de ações brasileiras com IA. Queria o feedback de vocês"
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio"
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil"
+	* "Tecnologia no jurídico: 5 tendências para 2026 - Debate Jurídico"
+
+Classificação: Quente
+Score: 8/10
+Sugestão de artigos: 2-3
+Ângulos sugeridos: Análise da plataforma, impacto na economia e mercado financeiro
+
+2. Economia e financeiro:
+	* "Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil"
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1"
+	* "Mercado financeiro estima inflação de 3,95% em 2026 - Poder360"
+
+Classificação: Moderada
+Score: 5/10
+Sugestão de artigos: 1-2
+Ângulos sugeridos: Análise da previsão da inflação, impacto na economia e mercado financeiro
+
+3. Esporte e entretenimento:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil"
+	* "Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil"
+	* "Flamengo vai mal e é derrotado pelo Lanús na Argentina; veja os melhores momentos"
+
+Class
+
+--- Fri Feb 20 04:51:34 2026 ---
+**Análise da lista de títulos**
+
+**Principais temas recorrentes:**
+
+1. Tecnologia e inovação
+2. Economia e inflação
+3. Esporte e turismo
+4. Mercado financeiro e negócios
+5. Notícias gerais e tendências
+
+**Agrupamentos semânticos (títulos que tratam do mesmo assunto):**
+
+1. Tendências tecnológicas para 2026:
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" - DComercio
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" - Fast Company Brasil
+	* "Tecnologia no jurídico: 5 tendências para 2026" - Debate Jurídico
+2. Mercado financeiro e inflação:
+	* "Mercado reduz previsão da inflação para 3,95% este ano" - Agência Brasil
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" - G1
+	* "Mercado financeiro estima inflação de 3,95% em 2026" - Poder360
+3. Esporte e turismo:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" - Times Brasil
+	* "Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi..." - Comitê Olímpico do Brasil
+4. Notícias gerais e tendências:
+	* "Globo amplia reformulação da GeTV e chega ao terceiro narrador para 2026" - Terra
+	* "Veja quais as profissões com menor futuro no mercado de trabalho em 2026, segundo relatório feito por IA" - O Globo
+
+**Frequência de cada tema:**
+
+1. Tecnologia e inovação (4)
+2. Economia e inflação (3)
+3. Esporte e turismo (2)
+4. Mercado financeiro e negócios (3)
+5. Notícias gerais e tendências (2)
+
+**Intensidade da tendência:**
+
+1. Tecnologia e inovação - quente
+2. Economia e inflação - moderada
+3. Esporte e turismo - baixa
+4. Mercado financeiro e negócios - moderada
+5. Notícias gerais e tendências - baixa
+
+**Classificação da tendência:**
+
+1. Tecnologia e inovação - quente
+2. Economia e inflação - moderada
+3. Esporte e turismo - baixa
+4. Mercado financeiro e negócios - moderada
+5. Notícias gerais e tendências - baixa
+
+**Score de 0 a 10:**
+
+1. Tecnologia e inovação - 8/10
+2. Economia e inflação - 6/10
+3. Esporte e turismo - 4/10
+4. Mercado financeiro e negócios - 7/10
+5. Notícias gerais e tendências - 3/10
+
+**Sugestão de quantos artigos gerar:**
+
+1. Tecnologia e inovação - 2-3 artigos
+2. Economia e inflação - 1-2 artigos
+3. Esporte e turismo - 1 artigo
+4. Mercado financeiro e negócios
+
+--- Fri Feb 20 05:14:37 2026 ---
+**Análise dos Títulos**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esporte e Lazer
+4. Política e Governo
+5. Mercado e Comércio
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA.
+	* O futuro da inteligência artificial na maior feira de tecnologia do mundo
+2. Economia e Finanças:
+	* Mercado reduz previsão da inflação para 3,95% este ano
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%
+	* Mercado financeiro estima inflação de 3,95% em 2026
+3. Esporte e Lazer:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi...
+	* Colômbia 0 x 1 Brasil | Sul-Americano Feminino Sub-20: melhores momentos
+4. Política e Governo:
+	* 'Governo brasileiro precisa proteger a indústria', diz presidente da Nissan
+5. Mercado e Comércio:
+	* Cupom Mercado Livre: 20% de desconto com economia de até 60 reais
+	* Com venda concentrada no B2B, Copa do Mundo 2026 deve dobrar número de turistas brasileiros
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (3)
+2. Economia e Finanças (3)
+3. Esporte e Lazer (3)
+4. Política e Governo (1)
+5. Mercado e Comércio (2)
+
+**Intensidade da Tendência:**
+
+* Baixa: Política e Governo
+* Moderada: Tecnologia e Inovação, Economia e Finanças, Esporte e Lazer, Mercado e Comércio
+
+**Classificação da Tendência:**
+
+1. Tecnologia e Inovação:
+	* Classificação: Quente
+	* Score: 8/10
+	* Sugestão de artigos: 3-4 artigos
+	* Ângulos sugeridos: Análise da plataforma, impacto na economia, perspectivas para o futuro
+2. Economia e Finanças:
+	* Classificação: Moderada
+	* Score: 6/10
+	* Sugestão de artigos: 2-3 artigos
+	* Ângulos sugeridos: Análise da inflação, impacto na economia, perspectivas para o futuro
+3. Esporte e Lazer:
+	* Classificação: Baixa
+	* Score: 4/10
+	* Sugestão de artigos: 1-2 artigos
+	* Ângulos sugeridos: Notícias esportivas, impacto na economia, perspectivas para o futuro
+4. Política e Governo:
+	* Classificação: Baixa
+	* Score: 3/10
+	* Sugestão de artigos: 1 artigo
+	* Ângulos sugeridos: Notícias políticas, impacto na economia, perspectivas para o futuro
+5. Mercado e Comércio:
+	* Classificação:
+
+--- Fri Feb 20 05:44:04 2026 ---
+**Análise de Tendências**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esporte e Lazer
+4. Política e Governo
+5. Mercado e Comércio
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA.
+	* 5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio
+	* O futuro da inteligência artificial na maior feira de tecnologia do mundo - Safra
+2. Economia e Finanças:
+	* Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1
+	* Mercado financeiro estima inflação de 3,95% em 2026 - Poder360
+3. Esporte e Lazer:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi... - Comitê Olímpico do Brasil
+	* Colômbia 0 x 1 Brasil | Sul-Americano Feminino Sub-20: melhores momentos - ge
+4. Política e Governo:
+	* ‘Governo brasileiro precisa proteger a indústria’, diz presidente da Nissan
+5. Mercado e Comércio:
+	* Cupom Mercado Livre: 20% de desconto com economia de até 60 reais - MKT Esportivo
+	* Com venda concentrada no B2B, Copa do Mundo 2026 deve dobrar número de turistas brasileiros - Máquina do Esporte
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (4)
+2. Economia e Finanças (3)
+3. Esporte e Lazer (3)
+4. Política e Governo (1)
+5. Mercado e Comércio (2)
+
+**Intensidade da Tendência:**
+
+* Baixa: Tecnologia e Inovação
+* Moderada: Economia e Finanças, Esporte e Lazer
+* Quente: Mercado e Comércio
+
+**Classificação da Tendência:**
+
+* Baixa: Tecnologia e Inovação
+* Moderada: Economia e Finanças, Esporte e Lazer
+* Quente: Mercado e Comércio
+* Explosiva: Nenhuma tendência identificada com frequência alta e impacto significativo.
+
+**Score de 0 a 10:**
+
+* Tecnologia e Inovação: 4/10
+* Economia e Finanças: 5/10
+* Esporte e Lazer: 6/10
+* Política e Governo: 2/10
+* Mercado e Comércio: 7/10
+
+**Sugestão de Quantos Artigos Gerar:**
+
+* Tecnologia e Inovação: 3-4 artigos
+* Economia e Finanças: 2-3 artigos
+* Esporte e Lazer: 1-2 artigos
+* Política e Governo: 1 artigo
+* Mercado e Comércio: 2-
+
+--- Fri Feb 20 06:06:59 2026 ---
+**Análise de Tendências**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação (5 títulos)
+2. Economia e Finanças (4 títulos)
+3. Esporte (3 títulos)
+4. Notícias Gerais (3 títulos)
+
+**Agrupamentos Semânticos:**
+
+1. Tecnologia e Inovação:
+	* "Criei uma plataforma gratuita de análise de ações brasileiras com IA" (Título 2)
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio" (Título 3)
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil" (Título 4)
+	* "O futuro da inteligência artificial na maior feira de tecnologia do mundo - Safra" (Título 14)
+2. Economia e Finanças:
+	* "Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil" (Título 5)
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1" (Título 6)
+	* "Mercado financeiro estima inflação de 3,95% em 2026 - Poder360" (Título 7)
+3. Esporte:
+	* "Colômbia 0 x 1 Brasil | Sul-Americano Feminino Sub-20: melhores momentos - ge" (Título 11)
+	* "Flamengo vai mal e é derrotado pelo Lanús na Argentina; veja os melhores momentos" (Título 12)
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (5 títulos, 20% da lista)
+2. Economia e Finanças (4 títulos, 16% da lista)
+3. Esporte (3 títulos, 12% da lista)
+
+**Intensidade da Tendência:**
+
+1. Tecnologia e Inovação - Quente
+2. Economia e Finanças - Moderada
+3. Esporte - Baixa
+
+**Classificação da Tendência:**
+
+1. Tecnologia e Inovação - Explosiva
+2. Economia e Finanças - Moderada
+3. Esporte - Baixa
+
+**Score de 0 a 10:**
+
+1. Tecnologia e Inovação - 8/10
+2. Economia e Finanças - 6/10
+3. Esporte - 4/10
+
+**Sugestão de Artigos:**
+
+1. Tecnologia e Inovação - 5 artigos
+	* "O futuro da inteligência artificial na maior feira de tecnologia do mundo"
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026"
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação"
+	* "Criei uma plataforma gratuita de análise de ações brasileiras com IA"
+	* "O impacto da inteligência artificial no mercado financeiro"
+2. Economia e Finanças - 3 artigos
+	* "Mercado reduz previsão da inflação para 3,95% este ano"
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%"
+	* "Mercado financeiro estima inflação de 3,95
+
+--- Fri Feb 20 06:30:12 2026 ---
+Aqui está a análise dos títulos:
+
+**Principais temas recorrentes:**
+
+1. Tecnologia e inovação
+2. Economia e inflação
+3. Esporte (Copa do Mundo, Jogos Olímpicos)
+4. Mercado financeiro
+5. Notícias gerais (Twitter, Flamengo)
+
+**Agrupamentos semânticos:**
+
+1. Tecnologia e inovação:
+	* "Criei uma plataforma gratuita de análise de ações brasileiras com IA"
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" - DComercio
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação" - Fast Company Brasil
+	* "Tecnologia no jurídico: 5 tendências para 2026" - Debate Jurídico
+2. Economia e inflação:
+	* "Mercado reduz previsão da inflação para 3,95% este ano" - Agência Brasil
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" - G1
+	* "Mercado financeiro estima inflação de 3,95% em 2026" - Poder360
+3. Esporte:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas" - Times Brasil
+	* "Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi..." - Comitê Olímpico do Brasil
+	* "Colômbia 0 x 1 Brasil | Sul-Americano Feminino Sub-20: melhores momentos" - ge
+4. Mercado financeiro:
+	* "Globo amplia reformulação da GeTV e chega ao terceiro narrador para 2026" - Terra
+5. Notícias gerais:
+	* "TWITTER: Eric Dane"
+	* "TWITTER: Flamengo"
+	* "Vocês acompanham a cobertura da Piauí sobre essa quebradeira de bancos puxada pelo Master?"
+	* "Estamos voltando!!! E lembrem-se..."
+
+**Frequência de cada tema:**
+
+1. Tecnologia e inovação (4)
+2. Economia e inflação (3)
+3. Esporte (3)
+4. Mercado financeiro (3)
+5. Notícias gerais (4)
+
+**Intensidade da tendência:**
+
+* Baixa: Notícias gerais, Twitter
+* Moderada: Tecnologia e inovação, Economia e inflação, Esporte
+* Quente: Mercado financeiro
+
+**Classificação da tendência:**
+
+* Baixa: 0-2
+* Moderada: 3-5
+* Quente: 6-8
+* Explosiva: 9-10
+
+Aqui estão as sugestões para cada tendência:
+
+**TENDÊNCIA:** Tecnologia e inovação
+**Tema:** Futuro da inteligência artificial na maior feira de tecnologia do mundo
+**Palavras-chave:** IA, tecnologia, inovação
+**Frequência:** 4
+**Classificação:** Moderada (5)
+**Score:** 7
+**Sugestão de artigos:** 2-3
+**Ângulos sugeridos:** Análise da aplicação da IA na economia brasileira, Impacto da inovação tecnológica no mercado financeiro
+
+**TENDÊNCIA:** Econom
+
+--- Fri Feb 20 06:53:24 2026 ---
+**Análise**
+
+**Principais temas recorrentes:**
+
+1. Tecnologia e inovação
+2. Economia e mercado financeiro
+3. Copa do Mundo 2026
+4. Indústria e setor aéreo
+5. Inteligência artificial
+
+**Agrupamentos semânticos (títulos que tratam do mesmo assunto):**
+
+1. Tecnologia e inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA.
+	* O futuro da inteligência artificial na maior feira de tecnologia do mundo
+2. Economia e mercado financeiro:
+	* Mercado reduz previsão da inflação para 3,95% este ano
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%
+	* Mercado financeiro estima inflação de 3,95% em 2026
+3. Copa do Mundo 2026:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas
+	* Com venda concentrada no B2B, Copa do Mundo 2026 deve dobrar número de turistas brasileiros
+
+**Frequência de cada tema:**
+
+1. Tecnologia e inovação (3)
+2. Economia e mercado financeiro (3)
+3. Copa do Mundo 2026 (2)
+4. Indústria e setor aéreo (2)
+5. Inteligência artificial (1)
+
+**Intensidade da tendência:**
+
+* Tecnologia e inovação: quente
+* Economia e mercado financeiro: moderada
+* Copa do Mundo 2026: moderada
+* Indústria e setor aéreo: baixa
+* Inteligência artificial: baixa
+
+**Tendências identificadas:**
+
+1. **Tecnologia e inovação**
+	* Tema: Desenvolvimento de tecnologias emergentes
+	* Palavras-chave: inteligência artificial, análise de ações brasileiras
+	* Frequência: 3
+	* Classificação: quente
+	* Score: 8/10
+	* Sugestão de artigos: 2-3 artigos sobre o uso da inteligência artificial em finanças e mercado financeiro
+	* Ângulos sugeridos: como a inteligência artificial está revolucionando a análise de ações brasileiras, impacto na economia brasileira
+2. **Economia e mercado financeiro**
+	* Tema: Previsão da inflação no Brasil
+	* Palavras-chave: inflação, mercado financeiro
+	* Frequência: 3
+	* Classificação: moderada
+	* Score: 6/10
+	* Sugestão de artigos: 1-2 artigos sobre a previsão da inflação no Brasil e suas implicações para o mercado financeiro
+	* Ângulos sugeridos: como a redução da previsão da inflação afeta os investimentos, impacto na economia brasileira
+3. **Copa do Mundo 2026**
+	* Tema: Impacto da Copa do Mundo 2026 no setor aéreo e turismo
+	* Palavras-chave: Copa do Mundo, setor aéreo, turismo
+	* Frequência: 2
+	* Classificação: moderada
+	* Score: 7/10
+	* Sugestão de artigos: 1-2 artigos sobre o impacto da Copa do Mundo 2026 no setor aéreo e turismo brasileiros
+
+
+--- Fri Feb 20 07:23:14 2026 ---
+**Análise de Tendências**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia e Inovação
+2. Economia e Finanças
+3. Esporte e Lazer
+4. Política e Governo
+5. Mercado e Comércio
+
+**Agrupamentos Semânticos (Títulos que Tratam do Mesmo Assunto):**
+
+1. Tecnologia e Inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA.
+	* O futuro da inteligência artificial na maior feira de tecnologia do mundo
+2. Economia e Finanças:
+	* Mercado reduz previsão da inflação para 3,95% este ano
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%
+	* Mercado financeiro estima inflação de 3,95% em 2026
+3. Esporte e Lazer:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas
+	* Jogos Olímpicos de Inverno, Copa do Mundo da FIFA e dois Mundi...
+	* Colômbia 0 x 1 Brasil | Sul-Americano Feminino Sub-20: melhores momentos
+4. Política e Governo:
+	* ‘Governo brasileiro precisa proteger a indústria’, diz presidente da Nissan
+5. Mercado e Comércio:
+	* Cupom Mercado Livre: 20% de desconto com economia de até 60 reais
+	* Com venda concentrada no B2B, Copa do Mundo de 2026 deve dobrar número de turistas brasileiros
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia e Inovação (3)
+2. Economia e Finanças (3)
+3. Esporte e Lazer (3)
+4. Política e Governo (1)
+5. Mercado e Comércio (2)
+
+**Intensidade da Tendência:**
+
+* Baixa: Política e Governo
+* Moderada: Tecnologia e Inovação, Economia e Finanças, Esporte e Lazer
+* Quente: Mercado e Comércio
+
+**Classificação da Tendência:**
+
+1. Tecnologia e Inovação - quente
+2. Economia e Finanças - moderada
+3. Esporte e Lazer - moderada
+4. Política e Governo - baixa
+5. Mercado e Comércio - quente
+
+**Score (0 a 10):**
+
+1. Tecnologia e Inovação - 8
+2. Economia e Finanças - 6
+3. Esporte e Lazer - 7
+4. Política e Governo - 2
+5. Mercado e Comércio - 9
+
+**Sugestão de Quantos Artigos Gerar:**
+
+1. Tecnologia e Inovação - 2-3 artigos
+2. Economia e Finanças - 1-2 artigos
+3. Esporte e Lazer - 1-2 artigos
+4. Política e Governo - 0-1 artigo
+5. Mercado e Comércio - 2-3 artigos
+
+**Sugestão de Ângulos Editoriais:**
+
+1. Tecnologia e Inovação:
+	* Impacto da inteligência artificial na economia brasileira
+	* Aplicação da tecnologia em diferentes setores
+2. Economia e Finanças:
+	* Análise da inflação
+
+--- Fri Feb 20 08:06:27 2026 ---
+**Análise de Tendências**
+
+**Principais temas recorrentes:**
+
+1. Tecnologia e inovação
+2. Economia e mercado financeiro
+3. Copa do Mundo de 2026
+4. Inteligência artificial
+5. Indústria e comércio
+
+**Agrupamentos semânticos (títulos que tratam do mesmo assunto):**
+
+1. Tecnologia e inovação:
+	* Criei uma plataforma gratuita de análise de ações brasileiras com IA.
+	* O futuro da inteligência artificial na maior feira de tecnologia do mundo
+2. Economia e mercado financeiro:
+	* Mercado reduz previsão da inflação para 3,95% este ano
+	* Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%
+	* Mercado financeiro estima inflação de 3,95% em 2026
+3. Copa do Mundo de 2026:
+	* Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas
+	* Com venda concentrada no B2B, Copa do Mundo de 2026 deve dobrar número de turistas brasileiros
+
+**Frequência de cada tema:**
+
+1. Tecnologia e inovação (3)
+2. Economia e mercado financeiro (3)
+3. Copa do Mundo de 2026 (2)
+4. Inteligência artificial (1)
+5. Indústria e comércio (1)
+
+**Intensidade da tendência:**
+
+* Baixa: Indústria e comércio
+* Moderada: Tecnologia e inovação, Economia e mercado financeiro
+* Quente: Copa do Mundo de 2026
+
+**Classificação da tendência:**
+
+* Baixa: Indústria e comércio (Score: 2)
+* Moderada: Tecnologia e inovação (Score: 5), Economia e mercado financeiro (Score: 5)
+* Quente: Copa do Mundo de 2026 (Score: 8)
+
+**Sugestão de artigos:**
+
+* Indústria e comércio: 1-2 artigos
+* Tecnologia e inovação: 3-4 artigos
+* Economia e mercado financeiro: 3-4 artigos
+* Copa do Mundo de 2026: 2-3 artigos
+
+**Sugestão de ângulos editoriais:**
+
+* Indústria e comércio:
+	+ Impacto da inflação na indústria brasileira
+	+ Tendências do comércio eletrônico no Brasil
+* Tecnologia e inovação:
+	+ Aplicação da inteligência artificial em diferentes setores
+	+ Inovações tecnológicas que mudam o jogo no mercado financeiro
+* Economia e mercado financeiro:
+	+ Análise da inflação e seu impacto na economia brasileira
+	+ Tendências do mercado financeiro e sua influência na economia global
+* Copa do Mundo de 2026:
+	+ Impacto da Copa do Mundo no setor aéreo europeu
+	+ Preparativos para a Copa do Mundo em termos de infraestrutura e turismo
+
+**TENDÊNCIA:**
+
+1. **Indústria e comércio**
+Tema: Indústria e comércio brasileiro
+Palavras-chave: indústria, comércio, inflação
+Frequência: Baixa (3)
+Classificação: Baixa (Score: 2)
+Sugestão
+
+--- Fri Feb 20 08:36:09 2026 ---
+Aqui estão os resultados da análise:
+
+**Tendências recorrentes:**
+
+1. Tecnologia e inovação (5 títulos)
+2. Economia e financeiro (4 títulos)
+3. Copa do Mundo 2026 (3 títulos)
+4. Inflação e mercado (3 títulos)
+
+**Agrupamentos semânticos:**
+
+1. Tecnologia e inovação:
+	* "Criei uma plataforma gratuita de análise de ações brasileiras com IA" (Título 2)
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026 - DComercio" (Título 3)
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação - Fast Company Brasil" (Título 4)
+	* "Três tendências tecnológicas para o varejo de proximidade em 2026 - Computer Weekly" (Título 5)
+2. Economia e financeiro:
+	* "Mercado reduz previsão da inflação para 3,95% este ano - Agência Brasil" (Título 6)
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95% - G1" (Título 7)
+	* "Mercado financeiro estima inflação de 3,95% em 2026 - Poder360" (Título 8)
+3. Copa do Mundo 2026:
+	* "Copa do Mundo 2026 anima setor aéreo europeu; veja o impacto nas companhias aéreas - Times Brasil" (Título 9)
+	* "Brasil enfrenta o Egito em último teste antes da Copa do Mundo 2026 - Muita Informação" (Título 10)
+
+**Frequência de cada tema:**
+
+1. Tecnologia e inovação (5 títulos, 20% da lista)
+2. Economia e financeiro (4 títulos, 16% da lista)
+3. Copa do Mundo 2026 (3 títulos, 12% da lista)
+
+**Intensidade da tendência:**
+
+1. Tecnologia e inovação: quente
+2. Economia e financeiro: moderada
+3. Copa do Mundo 2026: baixa
+
+**Classificação da tendência:**
+
+1. Tecnologia e inovação: quente (Score: 8/10)
+	* Sugestão de artigos: 5-7 artigos
+	* Ângulos sugeridos: "O impacto da inteligência artificial no mercado financeiro", "As principais tendências tecnológicas para o varejo em 2026"
+2. Economia e financeiro: moderada (Score: 6/10)
+	* Sugestão de artigos: 3-5 artigos
+	* Ângulos sugeridos: "O impacto da inflação no mercado financeiro", "As principais tendências econômicas para o Brasil em 2026"
+3. Copa do Mundo 2026: baixa (Score: 4/10)
+	* Sugestão de artigos: 1-2 artigos
+	* Ângulos sugeridos: "O impacto da Copa do Mundo na economia brasileira", "As principais tendências para o setor aéreo em 2026"
+
+**TENDÊNCIA:** Tecnologia e inovação
+**Tema:** Inteligência artificial e mercado financeiro
+**Palavras-chave:** IA, análise de ações, mercado finance
+
+--- Fri Feb 20 09:09:02 2026 ---
+**Análise dos Títulos**
+
+**Principais Temas Recorrentes:**
+
+1. Tecnologia (5)
+2. Economia e Finanças (4)
+3. Esportes (2)
+4. Notícias Gerais (4)
+
+**Agrupamentos Semânticos:**
+
+1. Tecnologia e Inovação:
+	* "Criei uma plataforma gratuita de análise de ações brasileiras com IA."
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026"
+	* "8 tendências tecnológicas explicam por que 2026 será o ano da inovação"
+	* "Três tendências tecnológicas para o varejo de proximidade em 2026"
+2. Economia e Finanças:
+	* "Mercado reduz previsão da inflação para 3,95% este ano"
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%"
+	* "Mercado financeiro estima inflação de 3,95% em 2026"
+3. Esportes:
+	* "▶️ Flamengo vai mal e é derrotado pelo Lanús na Argentina; veja os melhores momentos"
+	* "Brasil enfrenta o Egito em último teste antes da Copa do Mundo 2026"
+
+**Frequência de Cada Tema:**
+
+1. Tecnologia (5)
+2. Economia e Finanças (4)
+3. Esportes (2)
+4. Notícias Gerais (4)
+
+**Intensidade da Tendência:**
+
+* Baixa: 2
+* Moderada: 6
+* Quente: 1
+* Explosiva: 0
+
+**Classificação das Tendências:**
+
+1. Tecnologia e Inovação:
+	* "Criei uma plataforma gratuita de análise de ações brasileiras com IA." (Score: 8, Sugestão de artigos: 2, Ângulos sugeridos: "Análise da plataforma", "Impacto na economia")
+	* "5 tendências tecnológicas que vão definir o caixa do varejo em 2026" (Score: 9, Sugestão de artigos: 3, Ângulos sugeridos: "Análise das tendências", "Impacto no comércio")
+2. Economia e Finanças:
+	* "Mercado reduz previsão da inflação para 3,95% este ano" (Score: 7, Sugestão de artigos: 1, Ângulos sugeridos: "Análise da inflação", "Impacto na economia")
+	* "Boletim Focus: mercado financeiro reduz estimativa de inflação deste ano para 3,95%" (Score: 6, Sugestão de artigos: 1, Ângulos sugeridos: "Análise do boletim", "Impacto no mercado financeiro")
+	* "Mercado financeiro estima inflação de 3,95% em 2026" (Score: 8, Sugestão de artigos: 2, Ângulos sugeridos: "Análise da estimativa", "Impacto na economia")
+3. Esportes:
+	* "▶️ Flamengo vai mal e é derrotado pelo Lanús na Argentina; veja os melhores momentos" (Score: 5, Sugestão de artigos: 1, Ângulos sugeridos: "Análise do jogo", "Impacto no futebol brasileiro")
+	* "Brasil enfrenta o

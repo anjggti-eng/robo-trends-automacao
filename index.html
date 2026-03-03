@@ -1,0 +1,2597 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligence Factory | Global Trend Analytics</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --secondary: #64748b;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --border: #e2e8f0;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container { max-width: 1400px; margin: 0 auto; padding: 40px 20px; }
+
+        /* Header Section */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 60px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .brand h1 { 
+            font-size: 2.5rem; 
+            font-weight: 800; 
+            letter-spacing: -1.5px;
+            color: var(--text-main);
+            margin-bottom: 4px;
+        }
+
+        .brand p { color: var(--text-muted); font-weight: 400; font-size: 1.1rem; }
+
+        .status-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #dcfce7;
+            color: #166534;
+            padding: 8px 16px;
+            border-radius: 99px;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .pulse {
+            width: 10px;
+            height: 10px;
+            background: #22c55e;
+            border-radius: 50%;
+            box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+            animation: pulse-green 2s infinite;
+        }
+
+        @keyframes pulse-green {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+
+        /* Stats Section */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+
+        .stat-card {
+            background: var(--card);
+            padding: 24px;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .stat-card span { color: var(--text-muted); font-size: 0.875rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; }
+        .stat-card h3 { font-size: 2rem; font-weight: 700; margin-top: 8px; color: var(--text-main); }
+
+        /* Articles Grid */
+        .section-title { font-size: 1.5rem; font-weight: 700; margin-bottom: 30px; display: flex; align-items: center; gap: 12px; }
+        .section-title::before { content: ''; display: block; width: 4px; height: 24px; background: var(--primary); border-radius: 4px; }
+
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 32px;
+        }
+
+        .article-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            overflow: hidden;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .article-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+
+        .card-header {
+            height: 220px;
+            background: #f1f5f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-header::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.03) 100%);
+        }
+
+        .tag {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(4px);
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            z-index: 2;
+        }
+
+        .card-body { padding: 32px; flex-grow: 1; }
+        .card-body h2 { font-size: 1.75rem; font-weight: 700; line-height: 1.25; margin-bottom: 16px; color: var(--text-main); }
+        .card-body p { color: var(--text-muted); font-size: 1.05rem; line-height: 1.6; margin-bottom: 24px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+        .card-footer {
+            padding: 24px 32px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 500;
+        }
+
+        .author { display: flex; align-items: center; gap: 10px; color: var(--text-main); }
+        .author-img { width: 28px; height: 28px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: 800; }
+        .date { color: var(--text-muted); font-size: 0.875rem; }
+
+        .btn-read {
+            color: var(--primary);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: gap 0.2s;
+        }
+        .btn-social {
+            background: #f1f5f9;
+            color: var(--text-main);
+            padding: 10px 16px;
+            border-radius: 12px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+        .btn-social:hover {
+            background: #e2e8f0;
+            transform: scale(1.05);
+        }
+        .article-card:hover .btn-read { gap: 10px; }
+
+        /* Empty State */
+        .empty { grid-column: 1 / -1; text-align: center; padding: 120px 0; border: 2px dashed var(--border); border-radius: 32px; }
+        .empty h3 { font-size: 1.5rem; margin-bottom: 10px; }
+        .empty p { color: var(--text-muted); }
+
+        @media (max-width: 1024px) {
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            header { flex-direction: column; align-items: flex-start; gap: 20px; }
+        }
+
+        @media (max-width: 640px) {
+            .stats-grid { grid-template-columns: 1fr; }
+            .articles-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">
+                <h1>Intelligence Factory</h1>
+                <p>Monitoramento Global e Geração Estratégica AI-Powered • 2026</p>
+            </div>
+            <div class="status-badge">
+                <div class="pulse"></div>
+                SISTEMA OPERACIONAL
+            </div>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <span>Total de Papers</span>
+                <h3>106</h3>
+            </div>
+            <div class="stat-card">
+                <span>Model Intelligence</span>
+                <h3>Meta Llama 3</h3>
+            </div>
+            <div class="stat-card">
+                <span>Monitoramento</span>
+                <h3>24/7 Ativo</h3>
+            </div>
+            <div class="stat-card">
+                <span>Próxima Rodada</span>
+                <h3>Sincronizando...</h3>
+            </div>
+        </section>
+
+        <h2 class="section-title">Relatórios Estratégicos Recentes</h2>
+        
+        <div class="articles-grid">
+    
+            <div class="article-card" onclick="window.location.href='artigos/20260303_131610_924441.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">CARREIRAS_NEGOCIOS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Aqui Está O Conteúdo</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">03/03/2026 13:16</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260303_130901_191358.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">TECNOLOGIA_PRATICA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>A Revolução Na Tecnologia De Backlink: Introduzindo O Rankchase</h2>
+                    <p>** Descubra como impulsionar o crescimento do seu site com a ferramenta de backlink mais poderosa do mercado. O Rankchase é a solução ideal para encontrar parceiros de backlink de alta qualidade e impulsionar o seu SEO.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">03/03/2026 13:09</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260303_124111_852245.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Renda Extra: Trabalhe Em Casa À Noite E Ganhe Até R$ 7 Mil</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">03/03/2026 12:41</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260303_123439_418582.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Investimentos De Início: Aprenda Com Os Erros Do Passado</h2>
+                    <p>** Aprenda a evitar erros críticos ao investir e desenvolva uma estratégia eficaz para alcançar seus objetivos financeiros.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">03/03/2026 12:34</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260303_110306_806952.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">CARREIRAS_NEGOCIOS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Saindo Da Situação Atual: Estratégias Técnicas E Passos A Serem Seguidos</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">03/03/2026 11:03</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260303_105823_056793.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">TECNOLOGIA_PRATICA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>Desbloqueie O Poder Da Tecnologia: Automatizando A Extração De Dados Com Python</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">03/03/2026 10:58</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260303_103129_441018.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Renda Extra: A Estratégia De William John</h2>
+                    <p>** Aprenda a aumentar sua renda extra com a estratégia certa. Automatize suas tarefas rotineiras, diversifique suas fontes de renda e otimiza sua estratégia constantemente para maximizar o retorno.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">03/03/2026 10:31</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260303_102513_119986.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>O Saaspocalipse: O Setor Financeiro É Massacrado Nos Eua</h2>
+                    <p>** Superar a crise financeira com estratégias mais inovadoras e eficazes.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">03/03/2026 10:25</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_163305_001513.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">CARREIRAS_NEGOCIOS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Como Ganhar Grana?</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 16:33</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_162710_409149.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">TECNOLOGIA_PRATICA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>The 2028 Global Intelligence Crisis</h2>
+                    <p>Aprenda a utilizar a tecnologia de forma prática para melhorar sua vida e negócios.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 16:27</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_160026_737975.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>I Tracked Every Hour I Worked For A Week, And Honestly It Was Kind Of Embarrassing.</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 16:00</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_155442_177053.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Trump'S Action Against Iran Is Yet Another Wobble For Government Debt, Warns Ubs</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 15:54</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_142435_008926.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">CARREIRAS_NEGOCIOS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Movimento Fraco</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 14:24</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_141913_042265.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">TECNOLOGIA_PRATICA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>Are We Overcomplicating Automation With Ai?</h2>
+                    <p>Aprenda como a automação pode otimizar seus processos e reduzir erros. Descubra quando a similitude vence a complexidade.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 14:19</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_135208_723223.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Importar Produtos</h2>
+                    <p>** Aprenda como obter renda extra com uma estratégia clara e eficaz. Desenvolva habilidades novas, crie conteúdo de qualidade e aprenda marketing digital para aumentar sua renda.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 13:52</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_134525_412982.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Dúvida: Meu Dinheiro Não Deveria Estar Rendendo Mais?</h2>
+                    <p>** Aprenda a aumentar seu dinheiro em apenas 43 dias com esta estratégia financeira eficaz e segura.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 13:45</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_121641_342387.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">CARREIRAS_NEGOCIOS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>What The Leveraged Loan Market Can Tell Us About The Software Sell-Off</h2>
+                    <p>** Desbloqueie o potencial de sua carreira em negócios com nossas dicas e estratégias. Aprenda a desenvolver habilidades valiosas e construir sua rede de contatos para alcançar o sucesso em sua carreira.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 12:16</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_121111_222221.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">TECNOLOGIA_PRATICA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>What Automation Felt Borderline Unethical But Works Insanely Well?</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 12:11</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_114358_005807.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Detalhes Da Minha Renda Extra (Fevereiro)</h2>
+                    <p>Aprenda a aumentar sua renda extra com o método de William John no Kwai.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 11:43</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_113856_508814.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>90% Dos Salários Do Mp Passam De R$ 100 Mil E No Tj Desembargador Ganhou R$ 287 Mil</h2>
+                    <p>Aprenda as estratégias mais eficazes para dominar o mercado financeiro e melhorar seus resultados.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 11:38</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260302_104035_722153.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Dúvida: Meu Dinheiro Não Deveria Estar Rendendo Mais?</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">02/03/2026 10:40</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_164324_822254.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">PAUTAS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Bruno Bevan</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 16:43</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_153932_016134.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">PAUTAS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Gta Vi Xbox</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 15:39</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_143542_226955.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">PAUTAS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Fenerbahçe X Kasımpaşa</h2>
+                    <p>** Análise de pautas no futebol: como o Fenerbahçe pode superar o Kasımpaşa e voltar a ser um time competitivo no Campeonato Turco.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 14:35</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_133229_946524.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">PAUTAS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Lotofacil 3619</h2>
+                    <p>** Conheça as pautas para ganhar na Lotofácil e aumente suas chances de vencer. Uma estratégia bem definida é o segredo para o sucesso no jogo.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 13:32</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_122901_797559.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">PAUTAS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Parcial Paredão Bbb 26</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 12:29</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_113053_402671.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">CARREIRAS_NEGOCIOS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Feira Do Empreendedor 2025: 7 Franquias Baratas Que Estarão No Evento, Com Investimento A Partir De R$ 40 Mil - Pequenas Empresas & Grandes Negócios</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 11:30</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_112526_456920.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">PAUTAS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Juiz De Fora</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 11:25</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_110534_419122.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">TECNOLOGIA_PRATICA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>Chatgpt: O Que É, Como Funciona E Dicas Para Usar A Ferramenta - Fia – Fundação Instituto De Administração</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 11:05</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_104137_303783.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>4 Empresas Contratando Para Trabalhar Em Casa À Noite Em Home Office, Com Vagas Meio Período E Oportunidade De Ganhar Até R$ 7 Mil - Cpg Click Petróleo E Gás</h2>
+                    <p>** Ganhe renda extra trabalhando em casa à noite com as 4 empresas que contratam freelancers. Aprenda como desenvolver habilidades valiosas e encontrar oportunidades de trabalho remoto.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 10:41</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_101917_067273.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">PAUTAS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Everton X Manchester United</h2>
+                    <p>** Aprenda a aproveitar ao máximo a partida entre Everton e Manchester United com nossas dicas exclusivas. Saiba onde assistir e como se preparar para uma experiência emocionante.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 10:19</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260224_101834_806288.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Recorde De Vendas No Mercado Imobiliário, Mesmo Com Juros A 15%Aa...</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">24/02/2026 10:18</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_163650_019210.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Previdência - Ibge</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 16:36</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_141521_022314.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>29 franquias baratas para fazer renda extra em 2026, com investimento a partir de R$ 1 mil - Pequenas Empresas & Grandes Negócios</h2>
+                    <p>Descubra as 29 franquias baratas para fazer renda extra em 2026 com investimento a partir de R$ 1 mil.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 14:15</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_132930_702877.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Clientes do Will Bank: o que acontece agora com investimentos, dívidas e crédito - VEJA</h2>
+                    <p>** Entenda o que está acontecendo com suas finanças e como você pode aproveitar as oportunidades do mercado.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 13:29</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_131345_676091.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">PAUTAS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Rush</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 13:13</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_122345_747289.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">CARREIRAS_NEGOCIOS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Feira do Empreendedor 2025: 7 franquias baratas que estarão no evento, com investimento a partir de R$ 40 mil - Pequenas Empresas & Grandes Negócios</h2>
+                    <p>** Descubra as franquias baratas que podem ajudar você a alcançar o sucesso empreendedor. Leia mais sobre as oportunidades de investimento e como começar seu negócio com um orçamento limitado.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 12:23</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_120856_856665.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">PAUTAS</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Rush</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 12:08</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_120442_538468.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">TECNOLOGIA_PRATICA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>ChatGPT: o que é, como funciona e dicas para usar a ferramenta - FIA – Fundação Instituto de Administração</h2>
+                    <p>** Desbloqueie o potencial da inteligência artificial com o ChatGPT. Aprenda a utilizar essa ferramenta poderosa para impulsionar a criatividade e a produtividade.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 12:04</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_120112_690971.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Vagas de home office à noite com salários de até R$ 7mil; confira! - DOL</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 12:01</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_112647_792720.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Investimento a longo prazo para criança</h2>
+                    <p>** Build a secure financial future for your daughter with this step-by-step guide to saving and investing.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 11:26</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_095409_700986.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">TECNOLOGIA_PRATICA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>Como usar o chat GPT a favor da sua empresa - Serasa Experian</h2>
+                    <p>Descubra como utilizar o chat GPT para melhorar a eficiência e a produtividade em sua empresa.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 09:54</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_093921_019277.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>4 empresas contratando para trabalhar em casa à noite em home office, com vagas meio período e oportunidade de ganhar até R$ 7 mil - CPG Click Petróleo e Gás</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 09:39</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260223_091610_214508.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Vc voltaria para o Brasil?</h2>
+                    <p>** Aprenda como aumentar seus rendimentos com uma estratégia de investimento em etfs. Defina seu objetivo financeiro e escolha os etfs certos para sua carteira.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">23/02/2026 09:16</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_180907_017867.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">TECNOLOGIA_PRATICA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>ChatGPT grátis e sem cadastro: use chat AI em português no Brasil agora - Gazeta da Semana</h2>
+                    <p></p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 18:09</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_175759_725617.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">RENDA_EXTRA</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Trabalho em casa: veja 9 boas opções para gerar renda extra - Quero Bolsa</h2>
+                    <p>Descubra como trabalhar em casa pode ser um negocio lucrativo! Aprenda os segredos para gerar R$ 10 mil extra por mês.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 17:57</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_173616_646992.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Como ficam os 12 milhões de clientes do Will Bank após a liquidação? - CNN Brasil</h2>
+                    <p>Entenda como lidar com a liquidação do Will Bank e proteger seu patrimônio.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 17:36</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_171948_972708.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Financiar uma casa/apartamento e deixar alugado pagando o financiamento realmente funciona?</h2>
+                    <p>Descubra como financiar sua casa ou apartamento e deixar alugado para pagar o financiamento. Conheça os métodos realistas e as ferramentas que podem ajudá-lo a alcançar seus objetivos financeiros.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 17:19</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_171456_485958.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Financiar uma casa/apartamento e deixar alugado pagando o financiamento realmente funciona?</h2>
+                    <p>"Descubra como financiar sua casa ou apartamento e deixar alugado para pagar o financiamento. Um guia definitivo para aumentar sua renda extra."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 17:14</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_155236_192798.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Empresas Americanas Comemoram Vitória sobre Tarifas de Trump**</h2>
+                    <p>As empresas americanas comemoram a vitória sobre as tarifas de Trump, mas o processo de reembolsos levará tempo e implicações para a economia global.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:52</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_154403_427252.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Trump dispara contra ministros da Suprema Corte e diz ter alternativas para retomar tarifaço</h2>
+                    <p>O presidente dos EUA, Donald Trump, lança duras críticas contra os ministros da Suprema Corte e anuncia alternativas para retomar a política de tarifaço.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:44</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_153721_833426.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Trump Critica Decisão da Suprema Corte e Diz Ter Alternativas para Retomar Tarifaço**</h2>
+                    <p>O presidente dos EUA, Donald Trump, critica a decisão da Suprema Corte e anuncia alternativas para retomar a aplicação da tarifaço.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:37</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_152922_929641.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Trump fala sobre derrubada do tarifaço pela Suprema Corte dos EUA</h2>
+                    <p>"O presidente americano, Donald Trump, fala sobre a derrubada do tarifaço pela Suprema Corte dos EUA. Entenda as implicações para a economia e a política internacional."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:29</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_152136_305703.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Empresas comemoram vitória sobre as tarifas de Trump, mas reembolsos levarão tempo**</h2>
+                    <p>Empresas comemoram vitória sobre as tarifas de Trump, mas reembolsos levarão tempo - Entenda como a decisão afetará o mercado financeiro e a economia global.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:21</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_151725_839350.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**A Suprema Corte no Twitter: um fenômeno que repercutiu em todo o Brasil**</h2>
+                    <p>A Suprema Corte no Twitter: uma análise profunda sobre o impacto da rede social na justiça brasileira.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:17</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_151514_450645.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Ibovespa fecha estável em 158 mil pontos; dólar sobe a R$ 5,35 - CNN Brasil</h2>
+                    <p>Acompanhe a evolução do mercado financeiro com nossa análise diária: Ibovespa fecha estável em 158 mil pontos e o dólar sobe a R$ 5,35.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:15</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_151250_803772.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Mercado financeiro reduz para 4% projeção de inflação para 2026 - Agência Brasil</h2>
+                    <p>"O mercado financeiro reduz a projeção de inflação para 2026 para apenas 4%, um sinal de que a economia brasileira está se recuperando. Saiba mais sobre as implicações e consequências desse movimento."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:12</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_151047_458751.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Dólar e Bolsa recuam após PIB dos EUA crescer menos no quarto trimestre**</h2>
+                    <p>"O dólar e a Bolsa recuam após o PIB dos EUA crescer menos no quarto trimestre. Análise da tendência e implicações para o mercado financeiro."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:10</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_150824_693893.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Governador da Califórnia e possível candidato democrata à presidência reage à derrubada do tarifaço: 'Hora de pagar a conta'</h2>
+                    <p>O governador democrata da Califórnia reage à derrubada do tarifaço e avisa que é hora de pagar a conta. Qual são as implicações para o futuro econômico dos EUA?</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:08</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_150624_939205.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Trump comenta derrubada do tarifaço pela Suprema Corte dos EUA: Análise de Tendência</h2>
+                    <p>"O presidente americano, Donald Trump, comenta a decisão da Suprema Corte dos EUA sobre a derrubada do tarifaço. Entenda as implicações para a economia e a política internacional."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:06</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_150417_523552.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Justiça dos EUA mantém multa de R$ 1,2 bilhão contra a Tesla após acidente fatal com Autopilot**</h2>
+                    <p>A Justiça dos EUA mantém multa de R$ 1,2 bilhão contra a Tesla após acidente fatal com Autopilot. Análise da implicações para a indústria automotiva e a segurança rodoviária.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 15:04</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_143030_375428.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**Dorival pede menos estrangeiros no Brasil: Pagaremos preço alto**</h2>
+                    <p>O treinador da Seleção Brasileira, Dorival Júnior, pede menos estrangeiros no Brasil e prepara-se para uma batalha contra a FIFA.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:30</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_142813_016933.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**Português Repete Conto de Fadas e Vira Xodó: Mais Em Casa Aqui Do Que Em Portugal**</h2>
+                    <p>"A seleção portuguesa repete conto de fadas e vira xodó: descubra por quê a equipe não consegue se manter em casa"</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:28</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_142603_316894.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**Técnico Cláudio Caçapa sai do Botafogo após nova leva de demissões**</h2>
+                    <p>"O técnico Cláudio Caçapa deixa o Botafogo após nova leva de demissões no clube. Entenda as implicações para o futuro do time e a análise da situação."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:26</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_142358_962794.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Leclerc bate recorde e lidera dia final da segunda rodada de testes; Bortoleto fica no top-10</h2>
+                    <p>"Leclerc bate recorde e lidera dia final da segunda rodada de testes; Bortoleto fica no top-10. Análise da performance dos pilotos na pista de Barcelona."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:23</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_142206_040048.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**O fenômeno Leclerc explode no Twitter Brasil**</h2>
+                    <p>Descubra como o assunto 'Leclerc' está transformando a discussão no Twitter Brasil e as implicações para o mercado de marketing digital.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:22</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_142019_223724.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Café solúvel, uva, mel e pescados brasileiros podem ser impactados por derrubada do tarifaço de Trump; entenda</h2>
+                    <p>Entenda como a derrubada do tarifaço de Trump pode impactar o café solúvel, uva e mel brasileiros, além dos pescados nacionais.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:20</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_141800_290901.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Com vendas baixas, Tesla lança versão mais barata da Cybertruck</h2>
+                    <p>"A Tesla lança versão mais barata da Cybertruck, mas será suficiente para impulsionar as vendas? Analise os fatos e consequências."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:18</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_141528_015781.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Suprema Corte é alvo de críticas de Trump após decisão**</h2>
+                    <p>A Suprema Corte americana decide sobre a política econômica de Trump; o que isso significa para o futuro da economia global?</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:15</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_141332_447904.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Suprema Corte dos EUA derruba tarifas de Trump</h2>
+                    <p>A Suprema Corte dos EUA derruba as tarifas impostas por Trump, afetando a economia global e a política internacional.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:13</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_141141_282095.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Tarifaço de Trump derrubado: um golpe à economia global**</h2>
+                    <p>"O impacto da derrubada do tarifaço de Trump sobre os exportadores de aço e as implicações para a economia global"</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 14:11</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_135504_271559.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">IA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>[IFSC Verifica] A inteligência artificial está nos deixando mais burros? - Portal do IFSC</h2>
+                    <p>A inteligência artificial está nos deixando mais burros? Entenda a verdade por trás da notícia e descubra como isso pode afetar o futuro do trabalho.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:55</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_135302_572617.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">IA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>**Inteligência Artificial na Administração Pública: Benefícios Já Trazidos**</h2>
+                    <p>Descubra como a inteligência artificial está revolucionando a administração pública e trazendo benefícios para os cidadãos.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:53</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_135054_551948.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">IA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>**Inteligência Artificial Revoluciona Mercado de Trabalho no Brasil**</h2>
+                    <p>Descubra como a inteligência artificial está revolucionando o mercado de trabalho no Brasil, com um aumento de 163% no uso da tecnologia em apenas um ano.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:50</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_134829_838060.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">IA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>**Tá entrando agora no universo da Inteligência Artificial?**</h2>
+                    <p>Entenda como a inteligência artificial está mudando o jogo e descubra as implicações para o futuro da sociedade.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:48</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_134605_534194.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">IA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>Novidades sobre inteligência artificial: o que esperar da tecnologia em 2026? - TechTudo</h2>
+                    <p>Descubra o que a inteligência artificial tem reservado para 2026 e como essa tecnologia está revolucionando setores em todo o mundo.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:46</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_134301_412373.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">IA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>**Design das IAS: O que está por vir?**</h2>
+                    <p>Descubra as novidades do design das IAS no evento na Califórnia e entenda como isso pode impactar a indústria de tecnologia.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:43</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_134053_224645.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">IA</span>
+                    🤖
+                </div>
+                <div class="card-body">
+                    <h2>**Mercado de Trabalho Melhora no País, Mas Desafio da Desigualdade Permanece**</h2>
+                    <p>"Entenda como o mercado de trabalho melhora no país, mas a desigualdade permanece um desafio. Leia nossa análise profunda e estratégica sobre a tendência detectada."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:40</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_133835_035850.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Dorival comenta gramados e atletas estrangeiros no futebol brasileiro - R7 Esportes</h2>
+                    <p>Entenda como a presença de atletas estrangeiros e gramados influenciam o futebol brasileiro com a análise do especialista Dorival.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:38</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_133521_154574.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Futebol brasileiro: Confira como assistir a todos os jogos desta sexta-feira (20) - Portal ABC do ABC</h2>
+                    <p>Confira como assistir a todos os jogos do futebol brasileiro desta sexta-feira, com opções de TV e streaming online.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:35</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_133308_632058.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Flamengo surpreendeu e anunciou contratação mais cara da história do futebol brasileiro - Diario de Pernambuco</h2>
+                    <p>O Flamengo surpreendeu a todos ao anunciar a contratação mais cara da história do futebol brasileiro. Qual é o impacto disso na temporada e no futuro do clube?</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:33</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_131544_487573.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**Davi Melo busca criar sua própria história no Tricolor**</h2>
+                    <p>O filho de Felipe Melo, Davi, quer criar sua própria história no Tricolor e comenta a cobrança do pai.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:15</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_131309_041765.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**O Flamengo tem a defesa menos confiável entre todos os times da Série A em 2026**</h2>
+                    <p>O Flamengo tem a defesa menos confiável entre todos os times da Série A em 2026. Entenda por quê e como isso pode afetar o desempenho do time.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:13</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_131047_664957.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**Neymar não descarta aposentadoria no fim do ano**</h2>
+                    <p>"Neymar não descarta aposentadoria no fim do ano: entenda as implicações para o futebol brasileiro"</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:10</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_130829_330383.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**Mourinho é alvo de críticas de Kompany após 'erro enorme' na Seleção Brasileira**</h2>
+                    <p>"Kompany defende Vini Jr. e critica Mourinho após 'erro enorme' na Seleção Brasileira"</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:08</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_130628_149873.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Bortoleto na pista no último dia de testes da F1 no Bahrein; siga</h2>
+                    <p>"O piloto da Scuderia Ferrari, Charles Leclerc, causou polêmica ao ultrapassar a pista no último dia de testes da F1 no Bahrein. O que isso significa para o futuro do esporte?"</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:06</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_130421_545420.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>Presença de Bruno em jogo da Copa do Brasil é um circo macabro - ge</h2>
+                    <p>"Análise da presença de Bruno no jogo da Copa do Brasil e suas implicações para o esporte brasileiro."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:04</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_130206_784688.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>TWITTER: Argentina</h2>
+                    <p>Descubra por que o assunto 'Argentina' está bombando no Twitter Brasil e como isso pode impactar a mídia social em geral.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:02</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_130009_296192.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>TWITTER: Rabelo</h2>
+                    <p>Descubra o fenômeno "Rabelo" no Twitter Brasil e entenda como isso está mudando a forma como as pessoas se comunicam na internet.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 13:00</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_125810_075369.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Países reagem à derrubada das tarifas de Trump pela Suprema Corte dos EUA</h2>
+                    <p>A Suprema Corte dos EUA derruba as tarifas comerciais impostas por Trump, abrindo caminho para um futuro mais incerto na economia global.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:58</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_125556_764636.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Offshore e patrimônio internacional: Entenda o que é mais confiável quando o assunto é segurança patrimonial</h2>
+                    <p>Entenda como proteger seu patrimônio com a ajuda da offshore e do planejamento financeiro estratégico.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:55</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_124629_627310.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Tarifaço Derrubado: Quais os Próximos Passos e Como a Decisão Pode Afectar o Dólar e o Mercado Global**</h2>
+                    <p>Entenda como a decisão de derrubar a tarifaço pode afetar o dólar e o mercado global.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:46</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_122955_479815.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Nestlé vai deixar o negócio de sorvetes e focar em áreas mais lucrativas</h2>
+                    <p>"Nestlé abandona o setor de sorvetes e se concentra em áreas mais lucrativas. Entenda as implicações para a empresa e o mercado."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:29</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_122356_064260.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>TWITTER: #PlayParkEP1</h2>
+                    <p>Descubra como o assunto '#PlayParkEP1' está revolucionando a comunicação em redes sociais no Brasil.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:23</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_122314_765121.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>TWITTER: #PlayParkEP1</h2>
+                    <p>Descubra como o assunto '#PlayParkEP1' está revolucionando a comunicação social no Brasil. Leia nossa análise profunda e estratégica sobre as implicações futuras.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:23</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_121944_714388.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Reforma Trabalhista de Milei Avança no Senado Argentino**</h2>
+                    <p>A reforma trabalhista de Jair Bolsonaro (Milei) avança no Senado argentino e pode mudar o jogo da economia do país.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:19</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_121719_302528.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Tarifaço de Trump: relembre a judicialização do caso que chegou à Suprema Corte dos EUA</h2>
+                    <p>"Entenda a história por trás do Tarifaço de Trump e como isso afetou a economia global"</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:17</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_121226_814862.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Suprema Corte dos EUA Decide Contra Aumento de Tarifas Imposto por Trump**</h2>
+                    <p>A Suprema Corte dos EUA decide contra o aumento de tarifas imposto por Trump, afetando a economia global.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:12</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_120151_089212.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>De dois quilos molhada a 180 gramas: como marca pioneira de camisas resiste há 90 anos no Brasil - ge</h2>
+                    <p>Descubra a história da marca que resistiu ao tempo e às mudanças na indústria têxtil brasileira. De dois quilos molhada a 180 gramas, veja como essa camisa pioneira conquistou o mercado nacional.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 12:01</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_115923_289694.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Reforma trabalhista de Milei é aprovada no Senado após mudanças na Câmara</h2>
+                    <p>A reforma trabalhista de Milei é aprovada no Senado após mudanças na Câmara: o que isso significa para a economia e os empregados brasileiros?</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 11:59</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_115412_035523.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>**Reforma Trabalhista Na Argentina: O Que Muda**</h2>
+                    <p>Entenda as mudanças na reforma trabalhista na Argentina e como isso afetará a economia e os empregados do país.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 11:54</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_114910_858827.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Recorde, mesmo com SELIC a 15%…</h2>
+                    <p>"Aumento do desemprego e SELIC a 15%: como isso afeta a economia brasileira e o futuro dos investimentos?"</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 11:49</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_114402_359552.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>TJD-SP denuncia Abel Ferreira por bater palmas de forma irônica</h2>
+                    <p>"O que está por trás da denúncia de Abel Ferreira pelo TJD-SP? Entenda a discussão viral e as implicações futuras."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 11:44</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_113801_622515.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>**Dorival Júnior pede redução de estrangeiros no Brasil e diz: Pagaremos preço muito alto**</h2>
+                    <p>O ex-ministro da Fazenda, Dorival Júnior, pede redução de estrangeiros no Brasil e alerta que o país pagará um preço muito alto se não tomar medidas para controlar a imigração.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 11:38</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_113155_470370.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">ESPORTE</span>
+                    ⚽
+                </div>
+                <div class="card-body">
+                    <h2>TWITTER: Nintendo</h2>
+                    <p>Descubra por que o assunto 'Nintendo' está bombando no Twitter Brasil e como isso pode impactar a indústria de jogos eletrônicos.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 11:31</span>
+                </div>
+            </div>
+            
+            <div class="article-card" onclick="window.location.href='artigos/20260220_105616_224426.html'" style="cursor: pointer;">
+                <div class="card-header">
+                    <span class="tag">FINANCAS</span>
+                    📊
+                </div>
+                <div class="card-body">
+                    <h2>Dólar abre em queda de olho em dados dos EUA e desemprego no Brasil; Ibovespa recua</h2>
+                    <p>"O dólar abriu em queda ante a expectativa de dados econômicos fracos nos EUA e o desemprego no Brasil. Saiba como isso afeta o mercado financeiro e as perspectivas para o futuro."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div class="btn-read">Acessar Inteligência &rarr;</div>
+                        
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="author">
+                        <div class="author-img">AI</div>
+                        <span>Strategist AI</span>
+                    </div>
+                    <span class="date">20/02/2026 10:56</span>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
+    

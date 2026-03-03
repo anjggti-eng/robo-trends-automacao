@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Configurações sensíveis
+.env
+token.pickle
+client_secrets.json
+
+# Dados do Robô (Históricos e Artigos locais)
+artigos/
+social_packs/
+historico_publicações.json
+historico.json
+diag_log.txt
+diag_result.txt
+imagens_geradas/
+
+# Compilação
+build/
+dist/
+*.spec
+
+# IDEs
+.vscode/
+.idea/
